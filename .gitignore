@@ -1,0 +1,89 @@
+# Python
+
+__pycache__/
+.pytest_cache/
+*.py[cod]
+*.egg-info/
+
+# Virtual environments
+
+.venv/
+venv/
+env/
+
+# Environment / secrets
+
+.env
+.env.*
+
+# Generated banking data
+
+data/
+
+# Runtime logs
+
+logs/
+
+# Generated pipeline outputs
+
+outputs/
+
+# Generated model artifacts
+
+models/churn/artifacts/
+models/churn/**/artifacts/
+
+# Generated benchmark results
+
+models/churn/benchmark_results/*.csv
+models/churn/benchmark_results/*.png
+models/churn/tuning/results/
+
+# Generated inference artifacts
+
+inference/artifacts/
+
+# Generated explainability artifacts
+
+explainability/artifacts/
+
+# Generated MLOps artifacts
+
+mlops/artifacts/
+
+# Generated reports
+
+reports/
+
+# Temporary files
+
+*.tmp
+*.bak
+*.swp
+*~
+
+# OS files
+
+.DS_Store
+Thumbs.db
+!.env.example
+
+# Data must never be committed (synthetic or not)
+data_backup_duplicate_test/
+*.csv
+*.parquet
+*.xlsx
+*.db
+*.sqlite
+
+# Model binaries
+*.pkl
+*.joblib
+models/**/benchmark.csv
+
+# Scratch
+test.py
+dashboard/assets/*.png
+
+# Personal notes
+WHERE_I_STOPPED.md

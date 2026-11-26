@@ -1,0 +1,111 @@
+personas:
+
+  PERSONA_NAME:
+
+    weight: 0.22
+
+    demographics:
+
+      age:
+        min: 25
+        max: 60
+
+      gender:
+        M: 0.55
+        F: 0.45
+
+      income:
+        distribution: lognormal
+        min: 4000
+        max: 15000
+
+      marital_status:
+        Single: 0.35
+        Married: 0.55
+        Divorced: 0.06
+        Widowed: 0.04
+
+      children:
+        mean: 2
+
+      nationality:
+        Moroccan: 0.99
+        Foreign: 0.01
+
+      owns_house_probability: 0.42
+      mre_probability: 0.03
+      pme_probability: 0.04
+      ppe_probability: 0.01
+
+    professions:
+
+      Engineer: 0.18
+      Teacher: 0.12
+      Accountant: 0.10
+      Sales: 0.20
+      Technician: 0.15
+      Nurse: 0.10
+      Other: 0.15
+
+    sectors:
+
+      Banking: 0.10
+      Retail: 0.25
+      Services: 0.30
+      Industry: 0.15
+      Construction: 0.10
+      Government: 0.10
+
+    banking:
+
+      salary_day:
+        min: 28
+        max: 30
+
+      savings_rate:
+        min: 0.05
+        max: 0.15
+
+      debt_ratio:
+        min: 0.20
+        max: 0.40
+
+      opening_year:
+        min: 2012
+        max: 2026
+
+    accounts:
+
+      CURRENT: 0.99
+      SAVINGS: 0.45
+      FOREIGN: 0.02
+
+    products:
+
+      debit_card: 0.98
+      credit_card: 0.18
+      mortgage: 0.21
+      personal_loan: 0.30
+      auto_loan: 0.12
+      insurance: 0.25
+
+    behavior:
+
+      weekly_app_logins:
+        distribution: poisson
+        lambda: 3
+
+      monthly_transactions:
+        distribution: poisson
+        lambda: 35
+
+      atm_usage: 0.65
+      pos_usage: 0.70
+      ecommerce_usage: 0.42
+      merchant_loyalty: 0.65
+
+    risk:
+
+      churn_probability: 0.04
+      fraud_probability: 0.01
+      default_probability: 0.03

@@ -1,0 +1,101 @@
+cities:
+  - name: Casablanca
+    weight: 26
+    postal_codes: [20000, 20100, 20200, 20300, 20400]
+    agencies: [AG001, AG002, AG003, AG004, AG005, AG006]
+  - name: Rabat
+    weight: 8
+    postal_codes: [10000, 10010, 10020]
+    agencies: [AG007, AG008, AG009]
+  - name: Sale
+    weight: 6
+    postal_codes: [11000]
+    agencies: [AG010]
+  - name: Tangier
+    weight: 6
+    postal_codes: [90000, 90100]
+    agencies: [AG011, AG012]
+  - name: Fes
+    weight: 6
+    postal_codes: [30000, 30100]
+    agencies: [AG013, AG014]
+  - name: Marrakech
+    weight: 7
+    postal_codes: [40000, 40100]
+    agencies: [AG015, AG016]
+  - name: Agadir
+    weight: 5
+    postal_codes: [80000]
+    agencies: [AG017]
+  - name: Meknes
+    weight: 4
+    postal_codes: [50000]
+    agencies: [AG018]
+  - name: Kenitra
+    weight: 4
+    postal_codes: [14000]
+    agencies: [AG019]
+  - name: Oujda
+    weight: 3
+    postal_codes: [60000]
+    agencies: [AG020]
+  - name: Tetouan
+    weight: 2
+    postal_codes: [93000]
+    agencies: [AG021]
+  - name: El Jadida
+    weight: 2
+    postal_codes: [24000]
+    agencies: [AG022]
+  - name: Mohammedia
+    weight: 2
+    postal_codes: [28800]
+    agencies: [AG023]
+  - name: Beni Mellal
+    weight: 2
+    postal_codes: [23000]
+    agencies: [AG024]
+  - name: Nador
+    weight: 2
+    postal_codes: [62000]
+    agencies: [AG025]
+  - name: Safi
+    weight: 1
+    postal_codes: [46000]
+    agencies: [AG026]
+  - name: Khouribga
+    weight: 1
+    postal_codes: [25000]
+    agencies: [AG027]
+  - name: Larache
+    weight: 1
+    postal_codes: [92000]
+    agencies: [AG028]
+  - name: Essaouira
+    weight: 1
+    postal_codes: [44000]
+    agencies: [AG029]
+  - name: Errachidia
+    weight: 1
+    postal_codes: [52000]
+    agencies: [AG030]
+  - name: Ouarzazate
+    weight: 0.5
+    postal_codes: [45000]
+    agencies: [AG031]
+  - name: Guelmim
+    weight: 0.5
+    postal_codes: [81000]
+    agencies: [AG032]
+  - name: Laayoune
+    weight: 0.5
+    postal_codes: [70000]
+    agencies: [AG033]
+  - name: Dakhla
+    weight: 0.3
+    postal_codes: [73000]
+    agencies: [AG034]
+  - name: Ifrane
+    weight: 0.2
+    postal_codes: [53000]
+    agencies: [AG035]

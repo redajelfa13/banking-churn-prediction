@@ -1,0 +1,2258 @@
+professions:
+
+  MASS_MARKET:
+
+    description: "Retail, services, logistics and manual labor occupations."
+
+    professions:
+
+      - id: MM001
+        title: "Agent de Sécurité Privé"
+        weight: 0.08
+        sector: "Security Services"
+        salary:
+          min_mad: 3422
+          max_mad: 4500
+          mean_mad: 3750
+          std_mad: 250
+          distribution: "normal"
+          salary_frequency: monthly
+        employment:
+          type: employee
+          contract: CDI
+          stability: 0.65
+          employer_type: "PME"
+        banking:
+          salary_transfer_probability: 0.95
+          cash_income_probability: 0.05
+          loan_eligibility: 0.20
+          overdraft_risk: 0.55
+          primary_banking_channel: "atm"
+        digital:
+          mobile_banking: 0.45
+          ecommerce: 0.08
+
+      - id: MM002
+        title: "Caissier Supermarché"
+        weight: 0.07
+        sector: "Retail"
+        salary:
+          min_mad: 3422
+          max_mad: 4300
+          mean_mad: 3650
+          std_mad: 200
+          distribution: "normal"
+          salary_frequency: monthly
+        employment:
+          type: employee
+          contract: CDI
+          stability: 0.60
+          employer_type: "GE"
+        banking:
+          salary_transfer_probability: 0.98
+          cash_income_probability: 0.02
+          loan_eligibility: 0.25
+          overdraft_risk: 0.50
+          primary_banking_channel: "atm"
+        digital:
+          mobile_banking: 0.50
+          ecommerce: 0.12
+
+      - id: MM003
+        title: "Chauffeur de Petit Taxi"
+        weight: 0.06
+        sector: "Transport"
+        salary:
+          min_mad: 3500
+          max_mad: 5500
+          mean_mad: 4300
+          std_mad: 500
+          distribution: "lognormal"
+          salary_frequency: monthly
+        employment:
+          type: self_employed
+          contract: independent
+          stability: 0.35
+          employer_type: "Informal"
+        banking:
+          salary_transfer_probability: 0.05
+          cash_income_probability: 0.95
+          loan_eligibility: 0.10
+          overdraft_risk: 0.75
+          primary_banking_channel: "branch"
+        digital:
+          mobile_banking: 0.35
+          ecommerce: 0.05
+
+      - id: MM004
+        title: "Ouvrier de Câblage Automobile"
+        weight: 0.20
+        sector: "Manufacturing"
+        salary:
+          min_mad: 3422
+          max_mad: 5200
+          mean_mad: 4100
+          std_mad: 400
+          distribution: "normal"
+          salary_frequency: monthly
+        employment:
+          type: employee
+          contract: CDI
+          stability: 0.85
+          employer_type: "GE"
+        banking:
+          salary_transfer_probability: 0.99
+          cash_income_probability: 0.01
+          loan_eligibility: 0.55
+          overdraft_risk: 0.30
+          primary_banking_channel: "mobile"
+        digital:
+          mobile_banking: 0.75
+          ecommerce: 0.25
+
+      - id: MM005
+        title: "Vendeur en Magasin / Retail Assistant"
+        weight: 0.15
+        sector: "Retail"
+        salary:
+          min_mad: 3422
+          max_mad: 4800
+          mean_mad: 3800
+          std_mad: 300
+          distribution: "normal"
+          salary_frequency: monthly
+        employment:
+          type: employee
+          contract: CDD
+          stability: 0.45
+          employer_type: "PME"
+        banking:
+          salary_transfer_probability: 0.60
+          cash_income_probability: 0.40
+          loan_eligibility: 0.15
+          overdraft_risk: 0.60
+          primary_banking_channel: "atm"
+        digital:
+          mobile_banking: 0.55
+          ecommerce: 0.15
+
+      - id: MM006
+        title: "Ouvrier du Bâtiment / Maçon"
+        weight: 0.14
+        sector: "Construction"
+        salary:
+          min_mad: 3000
+          max_mad: 5500
+          mean_mad: 4000
+          std_mad: 600
+          distribution: "lognormal"
+          salary_frequency: monthly
+        employment:
+          type: self_employed
+          contract: informal
+          stability: 0.20
+          employer_type: "Informal"
+        banking:
+          salary_transfer_probability: 0.01
+          cash_income_probability: 0.99
+          loan_eligibility: 0.02
+          overdraft_risk: 0.80
+          primary_banking_channel: "branch"
+        digital:
+          mobile_banking: 0.15
+          ecommerce: 0.01
+
+      - id: MM007
+        title: "Livreur Moto / Coursier"
+        weight: 0.12
+        sector: "Logistics"
+        salary:
+          min_mad: 3500
+          max_mad: 6500
+          mean_mad: 4600
+          std_mad: 700
+          distribution: "lognormal"
+          salary_frequency: monthly
+        employment:
+          type: self_employed
+          contract: independent
+          stability: 0.40
+          employer_type: "PME"
+        banking:
+          salary_transfer_probability: 0.30
+          cash_income_probability: 0.70
+          loan_eligibility: 0.10
+          overdraft_risk: 0.70
+          primary_banking_channel: "mobile"
+        digital:
+          mobile_banking: 0.85
+          ecommerce: 0.40
+
+      - id: MM008
+        title: "Agent de Nettoyage / Technicien de Surface"
+        weight: 0.10
+        sector: "Cleaning Services"
+        salary:
+          min_mad: 3422
+          max_mad: 4000
+          mean_mad: 3550
+          std_mad: 150
+          distribution: "normal"
+          salary_frequency: monthly
+        employment:
+          type: employee
+          contract: CDI
+          stability: 0.55
+          employer_type: "PME"
+        banking:
+          salary_transfer_probability: 0.90
+          cash_income_probability: 0.10
+          loan_eligibility: 0.12
+          overdraft_risk: 0.65
+          primary_banking_channel: "atm"
+        digital:
+          mobile_banking: 0.25
+          ecommerce: 0.02
+
+      - id: MM009
+        title: "Téléconseiller Junior"
+        weight: 0.08
+        sector: "Services"
+        salary:
+          min_mad: 4000
+          max_mad: 6000
+          mean_mad: 4800
+          std_mad: 500
+          distribution: "normal"
+          salary_frequency: monthly
+        employment:
+          type: employee
+          contract: CDI
+          stability: 0.70
+          employer_type: "GE"
+        banking:
+          salary_transfer_probability: 1.00
+          cash_income_probability: 0.00
+          loan_eligibility: 0.50
+          overdraft_risk: 0.45
+          primary_banking_channel: "mobile"
+        digital:
+          mobile_banking: 0.90
+          ecommerce: 0.50
+  PRIVATE_EMPLOYEE:
+
+
+    description: "White-collar corporate professionals, technical specialists, and administrative executives."
+
+    professions:
+
+      - id: PE001
+        title: "Ingénieur Études et Développement Java"
+        weight: 0.08
+        sector: "IT"
+        salary:
+          min_mad: 8500
+          max_mad: 16000
+          mean_mad: 12000
+          std_mad: 1500
+          distribution: "normal"
+          salary_frequency: monthly
+        employment:
+          type: employee
+          contract: CDI
+          stability: 0.90
+          employer_type: "GE"
+        banking:
+          salary_transfer_probability: 1.00
+          cash_income_probability: 0.00
+          loan_eligibility: 0.85
+          overdraft_risk: 0.25
+          primary_banking_channel: "mobile"
+        digital:
+          mobile_banking: 0.95
+          ecommerce: 0.65
+
+      - id: PE002
+        title: "Chargé de Clientèle Banque"
+        weight: 0.07
+        sector: "Banking"
+        salary:
+          min_mad: 6500
+          max_mad: 12000
+          mean_mad: 8800
+          std_mad: 1000
+          distribution: "normal"
+          salary_frequency: monthly
+        employment:
+          type: employee
+          contract: CDI
+          stability: 0.92
+          employer_type: "GE"
+        banking:
+          salary_transfer_probability: 1.00
+          cash_income_probability: 0.00
+          loan_eligibility: 0.80
+          overdraft_risk: 0.20
+          primary_banking_channel: "mobile"
+        digital:
+          mobile_banking: 0.90
+          ecommerce: 0.50
+
+      - id: PE003
+        title: "Gestionnaire de Paie / Assistant RH"
+        weight: 0.05
+        sector: "HR"
+        salary:
+          min_mad: 5500
+          max_mad: 10000
+          mean_mad: 7200
+          std_mad: 800
+          distribution: "normal"
+          salary_frequency: monthly
+        employment:
+          type: employee
+          contract: CDI
+          stability: 0.80
+          employer_type: "PME"
+        banking:
+          salary_transfer_probability: 1.00
+          cash_income_probability: 0.00
+          loan_eligibility: 0.60
+          overdraft_risk: 0.35
+          primary_banking_channel: "mobile"
+        digital:
+          mobile_banking: 0.80
+          ecommerce: 0.35
+
+      - id: PE004
+        title: "Commercial Sédentaire / Inside Sales"
+        weight: 0.07
+        sector: "Sales"
+        salary:
+          min_mad: 5000
+          max_mad: 11000
+          mean_mad: 7500
+          std_mad: 1500
+          distribution: "lognormal"
+          salary_frequency: monthly
+        employment:
+          type: employee
+          contract: CDI
+          stability: 0.65
+          employer_type: "PME"
+        banking:
+          salary_transfer_probability: 0.90
+          cash_income_probability: 0.10
+          loan_eligibility: 0.50
+          overdraft_risk: 0.45
+          primary_banking_channel: "mobile"
+        digital:
+          mobile_banking: 0.85
+          ecommerce: 0.40
+
+      - id: PE005
+        title: "Comptable Confirmé"
+        weight: 0.06
+        sector: "Finance"
+        salary:
+          min_mad: 7000
+          max_mad: 14000
+          mean_mad: 9500
+          std_mad: 1200
+          distribution: "normal"
+          salary_frequency: monthly
+        employment:
+          type: employee
+          contract: CDI
+          stability: 0.85
+          employer_type: "PME"
+        banking:
+          salary_transfer_probability: 1.00
+          cash_income_probability: 0.00
+          loan_eligibility: 0.75
+          overdraft_risk: 0.30
+          primary_banking_channel: "atm"
+        digital:
+          mobile_banking: 0.75
+          ecommerce: 0.30
+
+      - id: PE006
+        title: "Ingénieur Qualité Automobile"
+        weight: 0.06
+        sector: "Industry"
+        salary:
+          min_mad: 9000
+          max_mad: 18000
+          mean_mad: 13000
+          std_mad: 1800
+          distribution: "normal"
+          salary_frequency: monthly
+        employment:
+          type: employee
+          contract: CDI
+          stability: 0.88
+          employer_type: "GE"
+        banking:
+          salary_transfer_probability: 1.00
+          cash_income_probability: 0.00
+          loan_eligibility: 0.85
+          overdraft_risk: 0.20
+          primary_banking_channel: "mobile"
+        digital:
+          mobile_banking: 0.90
+          ecommerce: 0.55
+
+      - id: PE007
+        title: "Chef de Projet Marketing Digital"
+        weight: 0.05
+        sector: "Marketing"
+        salary:
+          min_mad: 7500
+          max_mad: 15000
+          mean_mad: 10500
+          std_mad: 1400
+          distribution: "normal"
+          salary_frequency: monthly
+        employment:
+          type: employee
+          contract: CDI
+          stability: 0.75
+          employer_type: "PME"
+        banking:
+          salary_transfer_probability: 1.00
+          cash_income_probability: 0.00
+          loan_eligibility: 0.70
+          overdraft_risk: 0.35
+          primary_banking_channel: "mobile"
+        digital:
+          mobile_banking: 0.95
+          ecommerce: 0.70
+
+      - id: PE008
+        title: "Superviseur de Centre d'Appels"
+        weight: 0.06
+        sector: "BPO"
+        salary:
+          min_mad: 6500
+          max_mad: 11000
+          mean_mad: 8200
+          std_mad: 900
+          distribution: "normal"
+          salary_frequency: monthly
+        employment:
+          type: employee
+          contract: CDI
+          stability: 0.70
+          employer_type: "GE"
+        banking:
+          salary_transfer_probability: 1.00
+          cash_income_probability: 0.00
+          loan_eligibility: 0.65
+          overdraft_risk: 0.40
+          primary_banking_channel: "mobile"
+        digital:
+          mobile_banking: 0.90
+          ecommerce: 0.45
+
+      - id: PE009
+        title: "Infirmier en Clinique Privée"
+        weight: 0.04
+        sector: "Healthcare"
+        salary:
+          min_mad: 4500
+          max_mad: 8500
+          mean_mad: 6000
+          std_mad: 700
+          distribution: "normal"
+          salary_frequency: monthly
+        employment:
+          type: employee
+          contract: CDI
+          stability: 0.78
+          employer_type: "PME"
+        banking:
+          salary_transfer_probability: 0.95
+          cash_income_probability: 0.05
+          loan_eligibility: 0.50
+          overdraft_risk: 0.40
+          primary_banking_channel: "atm"
+        digital:
+          mobile_banking: 0.70
+          ecommerce: 0.20
+
+      - id: PE010
+        title: "Agent de Transit / Coordinateur Logistique"
+        weight: 0.05
+        sector: "Logistics"
+        salary:
+          min_mad: 5000
+          max_mad: 10000
+          mean_mad: 7000
+          std_mad: 1000
+          distribution: "normal"
+          salary_frequency: monthly
+        employment:
+          type: employee
+          contract: CDI
+          stability: 0.75
+          employer_type: "PME"
+        banking:
+          salary_transfer_probability: 0.95
+          cash_income_probability: 0.05
+          loan_eligibility: 0.55
+          overdraft_risk: 0.45
+          primary_banking_channel: "atm"
+        digital:
+          mobile_banking: 0.75
+          ecommerce: 0.25
+
+      - id: PE011
+        title: "Ingénieur Réseaux et Télécoms"
+        weight: 0.05
+        sector: "Telecom"
+        salary:
+          min_mad: 9500
+          max_mad: 19000
+          mean_mad: 13500
+          std_mad: 1600
+          distribution: "normal"
+          salary_frequency: monthly
+        employment:
+          type: employee
+          contract: CDI
+          stability: 0.90
+          employer_type: "GE"
+        banking:
+          salary_transfer_probability: 1.00
+          cash_income_probability: 0.00
+          loan_eligibility: 0.88
+          overdraft_risk: 0.20
+          primary_banking_channel: "mobile"
+        digital:
+          mobile_banking: 0.95
+          ecommerce: 0.60
+
+      - id: PE012
+        title: "Juriste d'Entreprise Junior"
+        weight: 0.04
+        sector: "Legal"
+        salary:
+          min_mad: 6000
+          max_mad: 11000
+          mean_mad: 8000
+          std_mad: 1000
+          distribution: "normal"
+          salary_frequency: monthly
+        employment:
+          type: employee
+          contract: CDI
+          stability: 0.82
+          employer_type: "PME"
+        banking:
+          salary_transfer_probability: 1.00
+          cash_income_probability: 0.00
+          loan_eligibility: 0.65
+          overdraft_risk: 0.30
+          primary_banking_channel: "mobile"
+        digital:
+          mobile_banking: 0.80
+          ecommerce: 0.30
+
+      - id: PE013
+        title: "Consultant Fonctionnel ERP"
+        weight: 0.05
+        sector: "IT"
+        salary:
+          min_mad: 8500
+          max_mad: 17000
+          mean_mad: 12500
+          std_mad: 1800
+          distribution: "normal"
+          salary_frequency: monthly
+        employment:
+          type: employee
+          contract: CDI
+          stability: 0.85
+          employer_type: "GE"
+        banking:
+          salary_transfer_probability: 1.00
+          cash_income_probability: 0.00
+          loan_eligibility: 0.80
+          overdraft_risk: 0.25
+          primary_banking_channel: "mobile"
+        digital:
+          mobile_banking: 0.92
+          ecommerce: 0.58
+
+      - id: PE014
+        title: "Auditeur Financier Junior"
+        weight: 0.04
+        sector: "Finance"
+        salary:
+          min_mad: 7500
+          max_mad: 13000
+          mean_mad: 9800
+          std_mad: 1100
+          distribution: "normal"
+          salary_frequency: monthly
+        employment:
+          type: employee
+          contract: CDI
+          stability: 0.80
+          employer_type: "GE"
+        banking:
+          salary_transfer_probability: 1.00
+          cash_income_probability: 0.00
+          loan_eligibility: 0.75
+          overdraft_risk: 0.35
+          primary_banking_channel: "mobile"
+        digital:
+          mobile_banking: 0.90
+          ecommerce: 0.50
+
+      - id: PE015
+        title: "Ingénieur Méthodes / Process"
+        weight: 0.05
+        sector: "Engineering"
+        salary:
+          min_mad: 8500
+          max_mad: 16500
+          mean_mad: 11800
+          std_mad: 1400
+          distribution: "normal"
+          salary_frequency: monthly
+        employment:
+          type: employee
+          contract: CDI
+          stability: 0.86
+          employer_type: "GE"
+        banking:
+          salary_transfer_probability: 1.00
+          cash_income_probability: 0.00
+          loan_eligibility: 0.82
+          overdraft_risk: 0.22
+          primary_banking_channel: "mobile"
+        digital:
+          mobile_banking: 0.88
+          ecommerce: 0.45
+
+      - id: PE016
+        title: "Délégué Médical"
+        weight: 0.04
+        sector: "Sales"
+        salary:
+          min_mad: 7000
+          max_mad: 15000
+          mean_mad: 10500
+          std_mad: 2000
+          distribution: "lognormal"
+          salary_frequency: monthly
+        employment:
+          type: employee
+          contract: CDI
+          stability: 0.75
+          employer_type: "GE"
+        banking:
+          salary_transfer_probability: 1.00
+          cash_income_probability: 0.00
+          loan_eligibility: 0.75
+          overdraft_risk: 0.30
+          primary_banking_channel: "mobile"
+        digital:
+          mobile_banking: 0.90
+          ecommerce: 0.40
+
+      - id: PE017
+        title: "Responsable Achats Junior"
+        weight: 0.04
+        sector: "Logistics"
+        salary:
+          min_mad: 7000
+          max_mad: 13000
+          mean_mad: 9200
+          std_mad: 1100
+          distribution: "normal"
+          salary_frequency: monthly
+        employment:
+          type: employee
+          contract: CDI
+          stability: 0.80
+          employer_type: "PME"
+        banking:
+          salary_transfer_probability: 1.00
+          cash_income_probability: 0.00
+          loan_eligibility: 0.70
+          overdraft_risk: 0.35
+          primary_banking_channel: "atm"
+        digital:
+          mobile_banking: 0.85
+          ecommerce: 0.38
+
+      - id: PE018
+        title: "Analyste Risques Crédit"
+        weight: 0.04
+        sector: "Banking"
+        salary:
+          min_mad: 8000
+          max_mad: 15000
+          mean_mad: 11000
+          std_mad: 1300
+          distribution: "normal"
+          salary_frequency: monthly
+        employment:
+          type: employee
+          contract: CDI
+          stability: 0.90
+          employer_type: "GE"
+        banking:
+          salary_transfer_probability: 1.00
+          cash_income_probability: 0.00
+          loan_eligibility: 0.85
+          overdraft_risk: 0.20
+          primary_banking_channel: "mobile"
+        digital:
+          mobile_banking: 0.92
+          ecommerce: 0.48
+
+      - id: PE019
+        title: "Infographiste / UX Designer"
+        weight: 0.03
+        sector: "Marketing"
+        salary:
+          min_mad: 5500
+          max_mad: 12000
+          mean_mad: 8200
+          std_mad: 1200
+          distribution: "normal"
+          salary_frequency: monthly
+        employment:
+          type: employee
+          contract: CDI
+          stability: 0.72
+          employer_type: "PME"
+        banking:
+          salary_transfer_probability: 0.95
+          cash_income_probability: 0.05
+          loan_eligibility: 0.58
+          overdraft_risk: 0.40
+          primary_banking_channel: "mobile"
+        digital:
+          mobile_banking: 0.94
+          ecommerce: 0.55
+
+      - id: PE020
+        title: "Pharmacien Assistant (Officine)"
+        weight: 0.03
+        sector: "Healthcare"
+        salary:
+          min_mad: 5000
+          max_mad: 9500
+          mean_mad: 6800
+          std_mad: 800
+          distribution: "normal"
+          salary_frequency: monthly
+        employment:
+          type: employee
+          contract: CDI
+          stability: 0.85
+          employer_type: "PME"
+        banking:
+          salary_transfer_probability: 0.95
+          cash_income_probability: 0.05
+          loan_eligibility: 0.60
+          overdraft_risk: 0.30
+          primary_banking_channel: "atm"
+        digital:
+          mobile_banking: 0.78
+          ecommerce: 0.22
+  PUBLIC_EMPLOYEE:
+
+    description: "Civil servants, state institutional agents, and public administration executives."
+
+    professions:
+
+      - id: PU001
+        title: "Enseignant du Primaire (Échelle 10)"
+        weight: 0.22
+        sector: "Education"
+        salary:
+          min_mad: 5500
+          max_mad: 11000
+          mean_mad: 7800
+          std_mad: 1200
+          distribution: "normal"
+          salary_frequency: monthly
+        employment:
+          type: employee
+          contract: titulaire
+          stability: 0.99
+          employer_type: "State"
+        banking:
+          salary_transfer_probability: 1.00
+          cash_income_probability: 0.00
+          loan_eligibility: 0.92
+          overdraft_risk: 0.15
+          primary_banking_channel: "atm"
+        digital:
+          mobile_banking: 0.70
+          ecommerce: 0.20
+
+      - id: PU002
+        title: "Enseignant du Secondaire (Échelle 11)"
+        weight: 0.15
+        sector: "Education"
+        salary:
+          min_mad: 7500
+          max_mad: 15500
+          mean_mad: 11200
+          std_mad: 1600
+          distribution: "normal"
+          salary_frequency: monthly
+        employment:
+          type: employee
+          contract: titulaire
+          stability: 0.99
+          employer_type: "State"
+        banking:
+          salary_transfer_probability: 1.00
+          cash_income_probability: 0.00
+          loan_eligibility: 0.95
+          overdraft_risk: 0.12
+          primary_banking_channel: "mobile"
+        digital:
+          mobile_banking: 0.82
+          ecommerce: 0.35
+
+      - id: PU003
+        title: "Adjoint Administratif (Échelle 9)"
+        weight: 0.08
+        sector: "Administration"
+        salary:
+          min_mad: 4500
+          max_mad: 8000
+          mean_mad: 5900
+          std_mad: 700
+          distribution: "normal"
+          salary_frequency: monthly
+        employment:
+          type: employee
+          contract: titulaire
+          stability: 0.98
+          employer_type: "State"
+        banking:
+          salary_transfer_probability: 1.00
+          cash_income_probability: 0.00
+          loan_eligibility: 0.85
+          overdraft_risk: 0.25
+          primary_banking_channel: "atm"
+        digital:
+          mobile_banking: 0.50
+          ecommerce: 0.10
+
+      - id: PU004
+        title: "Administrateur de l'État (Échelle 11)"
+        weight: 0.12
+        sector: "Administration"
+        salary:
+          min_mad: 8500
+          max_mad: 16500
+          mean_mad: 12000
+          std_mad: 1800
+          distribution: "normal"
+          salary_frequency: monthly
+        employment:
+          type: employee
+          contract: titulaire
+          stability: 0.99
+          employer_type: "State"
+        banking:
+          salary_transfer_probability: 1.00
+          cash_income_probability: 0.00
+          loan_eligibility: 0.95
+          overdraft_risk: 0.10
+          primary_banking_channel: "mobile"
+        digital:
+          mobile_banking: 0.88
+          ecommerce: 0.45
+
+      - id: PU005
+        title: "Infirmier Diplômé d'État (Secteur Public)"
+        weight: 0.08
+        sector: "Healthcare"
+        salary:
+          min_mad: 6200
+          max_mad: 12500
+          mean_mad: 8500
+          std_mad: 1300
+          distribution: "normal"
+          salary_frequency: monthly
+        employment:
+          type: employee
+          contract: titulaire
+          stability: 0.99
+          employer_type: "State"
+        banking:
+          salary_transfer_probability: 1.00
+          cash_income_probability: 0.02
+          loan_eligibility: 0.90
+          overdraft_risk: 0.18
+          primary_banking_channel: "atm"
+        digital:
+          mobile_banking: 0.75
+          ecommerce: 0.25
+
+      - id: PU006
+        title: "Gardien de la Paix / Brigadier (DGSN)"
+        weight: 0.10
+        sector: "Security"
+        salary:
+          min_mad: 5500
+          max_mad: 11500
+          mean_mad: 8000
+          std_mad: 1100
+          distribution: "normal"
+          salary_frequency: monthly
+        employment:
+          type: employee
+          contract: statut_special
+          stability: 1.00
+          employer_type: "State"
+        banking:
+          salary_transfer_probability: 1.00
+          cash_income_probability: 0.00
+          loan_eligibility: 0.95
+          overdraft_risk: 0.20
+          primary_banking_channel: "atm"
+        digital:
+          mobile_banking: 0.65
+          ecommerce: 0.18
+
+      - id: PU007
+        title: "Ingénieur d'État (Ministères / Collectivités)"
+        weight: 0.06
+        sector: "Engineering"
+        salary:
+          min_mad: 9500
+          max_mad: 21000
+          mean_mad: 14500
+          std_mad: 2200
+          distribution: "normal"
+          salary_frequency: monthly
+        employment:
+          type: employee
+          contract: titulaire
+          stability: 0.99
+          employer_type: "State"
+        banking:
+          salary_transfer_probability: 1.00
+          cash_income_probability: 0.00
+          loan_eligibility: 0.96
+          overdraft_risk: 0.08
+          primary_banking_channel: "mobile"
+        digital:
+          mobile_banking: 0.90
+          ecommerce: 0.50
+
+      - id: PU008
+        title: "Professeur de l'Enseignement Supérieur"
+        weight: 0.03
+        sector: "Education"
+        salary:
+          min_mad: 14000
+          max_mad: 28000
+          mean_mad: 19500
+          std_mad: 3500
+          distribution: "normal"
+          salary_frequency: monthly
+        employment:
+          type: employee
+          contract: titulaire
+          stability: 1.00
+          employer_type: "State"
+        banking:
+          salary_transfer_probability: 1.00
+          cash_income_probability: 0.00
+          loan_eligibility: 0.98
+          overdraft_risk: 0.05
+          primary_banking_channel: "mobile"
+        digital:
+          mobile_banking: 0.92
+          ecommerce: 0.60
+
+      - id: PU009
+        title: "Médecin Généraliste (Santé Publique)"
+        weight: 0.04
+        sector: "Healthcare"
+        salary:
+          min_mad: 12500
+          max_mad: 24000
+          mean_mad: 16800
+          std_mad: 2500
+          distribution: "normal"
+          salary_frequency: monthly
+        employment:
+          type: employee
+          contract: titulaire
+          stability: 0.99
+          employer_type: "State"
+        banking:
+          salary_transfer_probability: 1.00
+          cash_income_probability: 0.00
+          loan_eligibility: 0.97
+          overdraft_risk: 0.07
+          primary_banking_channel: "mobile"
+        digital:
+          mobile_banking: 0.88
+          ecommerce: 0.40
+
+      - id: PU010
+        title: "Rédacteur Territorial (Collectivités)"
+        weight: 0.05
+        sector: "Administration"
+        salary:
+          min_mad: 5000
+          max_mad: 9500
+          mean_mad: 6800
+          std_mad: 900
+          distribution: "normal"
+          salary_frequency: monthly
+        employment:
+          type: employee
+          contract: titulaire
+          stability: 0.98
+          employer_type: "Collectivité Territoriale"
+        banking:
+          salary_transfer_probability: 1.00
+          cash_income_probability: 0.00
+          loan_eligibility: 0.88
+          overdraft_risk: 0.22
+          primary_banking_channel: "atm"
+        digital:
+          mobile_banking: 0.55
+          ecommerce: 0.15
+
+      - id: PU011
+        title: "Inspecteur des Douanes / Impôts"
+        weight: 0.04
+        sector: "Finance"
+        salary:
+          min_mad: 7500
+          max_mad: 16000
+          mean_mad: 11000
+          std_mad: 1800
+          distribution: "normal"
+          salary_frequency: monthly
+        employment:
+          type: employee
+          contract: titulaire
+          stability: 0.99
+          employer_type: "State"
+        banking:
+          salary_transfer_probability: 1.00
+          cash_income_probability: 0.00
+          loan_eligibility: 0.95
+          overdraft_risk: 0.12
+          primary_banking_channel: "mobile"
+        digital:
+          mobile_banking: 0.85
+          ecommerce: 0.38
+
+      - id: PU012
+        title: "Technicien de 3ème Grade (Secteur Public)"
+        weight: 0.03
+        sector: "Engineering"
+        salary:
+          min_mad: 4800
+          max_mad: 9500
+          mean_mad: 6700
+          std_mad: 1000
+          distribution: "normal"
+          salary_frequency: monthly
+        employment:
+          type: employee
+          contract: titulaire
+          stability: 0.99
+          employer_type: "State"
+        banking:
+          salary_transfer_probability: 1.00
+          cash_income_probability: 0.00
+          loan_eligibility: 0.88
+          overdraft_risk: 0.18
+          primary_banking_channel: "atm"
+        digital:
+          mobile_banking: 0.62
+          ecommerce: 0.18
+
+  MERCHANT:
+
+    description: "Retailers, traditional shopkeepers, independent artisans, and self-employed trade business owners."
+
+    professions:
+
+      - id: ME001
+        title: "Épicier de Quartier (Hanout)"
+        weight: 0.20
+        sector: "Retail"
+        salary:
+          min_mad: 4500
+          max_mad: 11000
+          mean_mad: 6800
+          std_mad: 1500
+          distribution: "lognormal"
+          salary_frequency: monthly
+        employment:
+          type: self_employed
+          contract: patente
+          stability: 0.75
+          employer_type: "Solo"
+        banking:
+          salary_transfer_probability: 0.15
+          cash_income_probability: 0.85
+          loan_eligibility: 0.30
+          overdraft_risk: 0.50
+          primary_banking_channel: "branch"
+        digital:
+          mobile_banking: 0.40
+          ecommerce: 0.05
+
+      - id: ME002
+        title: "Marchand de Vêtements (Kissariat / Souk)"
+        weight: 0.15
+        sector: "Retail"
+        salary:
+          min_mad: 5000
+          max_mad: 16000
+          mean_mad: 9000
+          std_mad: 2500
+          distribution: "lognormal"
+          salary_frequency: monthly
+        employment:
+          type: self_employed
+          contract: patente
+          stability: 0.60
+          employer_type: "Solo"
+        banking:
+          salary_transfer_probability: 0.10
+          cash_income_probability: 0.90
+          loan_eligibility: 0.35
+          overdraft_risk: 0.60
+          primary_banking_channel: "branch"
+        digital:
+          mobile_banking: 0.55
+          ecommerce: 0.20
+
+      - id: ME003
+        title: "Gérant de Café / Snack Indépendant"
+        weight: 0.12
+        sector: "Services"
+        salary:
+          min_mad: 6000
+          max_mad: 22000
+          mean_mad: 11500
+          std_mad: 3500
+          distribution: "lognormal"
+          salary_frequency: monthly
+        employment:
+          type: self_employed
+          contract: patente
+          stability: 0.65
+          employer_type: "TPE"
+        banking:
+          salary_transfer_probability: 0.25
+          cash_income_probability: 0.75
+          loan_eligibility: 0.45
+          overdraft_risk: 0.55
+          primary_banking_channel: "atm"
+        digital:
+          mobile_banking: 0.60
+          ecommerce: 0.10
+
+      - id: ME004
+        title: "Coiffeur / Gérant de Salon de Coiffure"
+        weight: 0.10
+        sector: "Services"
+        salary:
+          min_mad: 4000
+          max_mad: 12000
+          mean_mad: 7000
+          std_mad: 1800
+          distribution: "normal"
+          salary_frequency: monthly
+        employment:
+          type: self_employed
+          contract: auto_entrepreneur
+          stability: 0.70
+          employer_type: "Solo"
+        banking:
+          salary_transfer_probability: 0.20
+          cash_income_probability: 0.80
+          loan_eligibility: 0.35
+          overdraft_risk: 0.40
+          primary_banking_channel: "atm"
+        digital:
+          mobile_banking: 0.65
+          ecommerce: 0.15
+
+      - id: ME005
+        title: "Marchand de Fruits et Légumes (Magasin)"
+        weight: 0.10
+        sector: "Retail"
+        salary:
+          min_mad: 4500
+          max_mad: 14000
+          mean_mad: 7800
+          std_mad: 2000
+          distribution: "lognormal"
+          salary_frequency: monthly
+        employment:
+          type: self_employed
+          contract: informal
+          stability: 0.55
+          employer_type: "Solo"
+        banking:
+          salary_transfer_probability: 0.05
+          cash_income_probability: 0.95
+          loan_eligibility: 0.15
+          overdraft_risk: 0.65
+          primary_banking_channel: "branch"
+        digital:
+          mobile_banking: 0.30
+          ecommerce: 0.02
+
+      - id: ME006
+        title: "Artisan Menuisier / Ferronnier"
+        weight: 0.08
+        sector: "Construction"
+        salary:
+          min_mad: 5000
+          max_mad: 15000
+          mean_mad: 8500
+          std_mad: 2200
+          distribution: "normal"
+          salary_frequency: monthly
+        employment:
+          type: self_employed
+          contract: patente
+          stability: 0.60
+          employer_type: "TPE"
+        banking:
+          salary_transfer_probability: 0.30
+          cash_income_probability: 0.70
+          loan_eligibility: 0.40
+          overdraft_risk: 0.45
+          primary_banking_channel: "branch"
+        digital:
+          mobile_banking: 0.50
+          ecommerce: 0.08
+
+      - id: ME007
+        title: "Grossiste de Proximité (Alimentation/Divers)"
+        weight: 0.05
+        sector: "Retail"
+        salary:
+          min_mad: 15000
+          max_mad: 45000
+          mean_mad: 24000
+          std_mad: 6500
+          distribution: "lognormal"
+          salary_frequency: monthly
+        employment:
+          type: self_employed
+          contract: patente
+          stability: 0.80
+          employer_type: "TPE"
+        banking:
+          salary_transfer_probability: 0.60
+          cash_income_probability: 0.40
+          loan_eligibility: 0.65
+          overdraft_risk: 0.50
+          primary_banking_channel: "branch"
+        digital:
+          mobile_banking: 0.70
+          ecommerce: 0.12
+
+      - id: ME008
+        title: "Gérant de Bureau de Tabac / Presse"
+        weight: 0.06
+        sector: "Retail"
+        salary:
+          min_mad: 7000
+          max_mad: 20000
+          mean_mad: 12000
+          std_mad: 3000
+          distribution: "normal"
+          salary_frequency: monthly
+        employment:
+          type: self_employed
+          contract: licence_etat
+          stability: 0.85
+          employer_type: "Solo"
+        banking:
+          salary_transfer_probability: 0.45
+          cash_income_probability: 0.55
+          loan_eligibility: 0.60
+          overdraft_risk: 0.35
+          primary_banking_channel: "branch"
+        digital:
+          mobile_banking: 0.55
+          ecommerce: 0.05
+
+      - id: ME009
+        title: "Commerçant E-commerce Local (Auto-entrepreneur)"
+        weight: 0.08
+        sector: "Retail"
+        salary:
+          min_mad: 4000
+          max_mad: 20000
+          mean_mad: 9500
+          std_mad: 3800
+          distribution: "lognormal"
+          salary_frequency: monthly
+        employment:
+          type: self_employed
+          contract: auto_entrepreneur
+          stability: 0.50
+          employer_type: "Solo"
+        banking:
+          salary_transfer_probability: 0.80
+          cash_income_probability: 0.20
+          loan_eligibility: 0.40
+          overdraft_risk: 0.60
+          primary_banking_channel: "mobile"
+        digital:
+          mobile_banking: 0.95
+          ecommerce: 0.85
+
+      - id: ME010
+        title: "Gérant de Boucherie Traditionnelle"
+        weight: 0.06
+        sector: "Retail"
+        salary:
+          min_mad: 6000
+          max_mad: 18000
+          mean_mad: 10500
+          std_mad: 2800
+          distribution: "normal"
+          salary_frequency: monthly
+        employment:
+          type: self_employed
+          contract: patente
+          stability: 0.70
+          employer_type: "Solo"
+        banking:
+          salary_transfer_probability: 0.15
+          cash_income_probability: 0.85
+          loan_eligibility: 0.40
+          overdraft_risk: 0.45
+          primary_banking_channel: "atm"
+        digital:
+          mobile_banking: 0.45
+          ecommerce: 0.05
+  MOROCCAN_RESIDENT_ABROAD:
+
+    description: "Moroccan citizens living and working abroad (MRE), characterized by foreign currency income, regular remittances, and high real estate investment potential in Morocco."
+
+    professions:
+
+      - id: MR001
+        title: "Ingénieur / Cadre Tech (Europe - France/Allemagne)"
+        weight: 0.22
+        sector: "Technology"
+        salary:
+          min_mad: 25000
+          max_mad: 65000
+          mean_mad: 42000
+          std_mad: 8000
+          distribution: "lognormal"
+          salary_frequency: monthly
+        employment:
+          type: employee
+          contract: cdi
+          stability: 0.96
+          employer_type: "Private"
+        banking:
+          salary_transfer_probability: 0.95
+          cash_income_probability: 0.00
+          loan_eligibility: 0.88
+          overdraft_risk: 0.05
+          primary_banking_channel: "mobile"
+        digital:
+          mobile_banking: 0.95
+          ecommerce: 0.90
+
+      - id: MR002
+        title: "Ouvrier Qualifié / Secteur BTP (Europe - France/Belgique)"
+        weight: 0.16
+        sector: "Construction"
+        salary:
+          min_mad: 16000
+          max_mad: 28000
+          mean_mad: 21000
+          std_mad: 3000
+          distribution: "normal"
+          salary_frequency: monthly
+        employment:
+          type: employee
+          contract: cdi
+          stability: 0.90
+          employer_type: "Private"
+        banking:
+          salary_transfer_probability: 0.85
+          cash_income_probability: 0.10
+          loan_eligibility: 0.78
+          overdraft_risk: 0.15
+          primary_banking_channel: "branch"
+        digital:
+          mobile_banking: 0.75
+          ecommerce: 0.40
+
+      - id: MR003
+        title: "Employé de Restauration / Hôtellerie (Europe - Espagne/Italie)"
+        weight: 0.12
+        sector: "Hospitality"
+        salary:
+          min_mad: 12000
+          max_mad: 24000
+          mean_mad: 16500
+          std_mad: 2500
+          distribution: "normal"
+          salary_frequency: monthly
+        employment:
+          type: employee
+          contract: cdd_long
+          stability: 0.78
+          employer_type: "Private"
+        banking:
+          salary_transfer_probability: 0.75
+          cash_income_probability: 0.20
+          loan_eligibility: 0.65
+          overdraft_risk: 0.22
+          primary_banking_channel: "atm"
+        digital:
+          mobile_banking: 0.80
+          ecommerce: 0.45
+
+      - id: MR004
+        title: "Cadre Financier / Consultant (Moyen-Orient - Émirats/KSA)"
+        weight: 0.08
+        sector: "Finance"
+        salary:
+          min_mad: 45000
+          max_mad: 120000
+          mean_mad: 75000
+          std_mad: 18000
+          distribution: "lognormal"
+          salary_frequency: monthly
+        employment:
+          type: employee
+          contract: cdi_local
+          stability: 0.88
+          employer_type: "Private"
+        banking:
+          salary_transfer_probability: 1.00
+          cash_income_probability: 0.00
+          loan_eligibility: 0.85
+          overdraft_risk: 0.04
+          primary_banking_channel: "mobile"
+        digital:
+          mobile_banking: 0.98
+          ecommerce: 0.95
+
+      - id: MR005
+        title: "Ouvrier Agricole Saisonnier (Europe du Sud)"
+        weight: 0.09
+        sector: "Agriculture"
+        salary:
+          min_mad: 9500
+          max_mad: 16000
+          mean_mad: 12500
+          std_mad: 1500
+          distribution: "normal"
+          salary_frequency: monthly
+        employment:
+          type: employee
+          contract: saisonnier
+          stability: 0.60
+          employer_type: "Private"
+        banking:
+          salary_transfer_probability: 0.50
+          cash_income_probability: 0.45
+          loan_eligibility: 0.35
+          overdraft_risk: 0.30
+          primary_banking_channel: "branch"
+        digital:
+          mobile_banking: 0.55
+          ecommerce: 0.15
+
+      - id: MR006
+        title: "Médecin / Professionnel de Santé (Europe - France/Belgique)"
+        weight: 0.05
+        sector: "Healthcare"
+        salary:
+          min_mad: 40000
+          max_mad: 110000
+          mean_mad: 68000
+          std_mad: 15000
+          distribution: "lognormal"
+          salary_frequency: monthly
+        employment:
+          type: employee
+          contract: titulaire_hospitalier
+          stability: 0.98
+          employer_type: "State"
+        banking:
+          salary_transfer_probability: 0.98
+          cash_income_probability: 0.00
+          loan_eligibility: 0.92
+          overdraft_risk: 0.03
+          primary_banking_channel: "mobile"
+        digital:
+          mobile_banking: 0.94
+          ecommerce: 0.82
+
+      - id: MR007
+        title: "Commerçant / Entrepreneur Indépendant (Europe)"
+        weight: 0.06
+        sector: "Retail"
+        salary:
+          min_mad: 20000
+          max_mad: 70000
+          mean_mad: 38000
+          std_mad: 11000
+          distribution: "lognormal"
+          salary_frequency: monthly
+        employment:
+          type: self_employed
+          contract: independant
+          stability: 0.75
+          employer_type: "TPE"
+        banking:
+          salary_transfer_probability: 0.60
+          cash_income_probability: 0.25
+          loan_eligibility: 0.60
+          overdraft_risk: 0.25
+          primary_banking_channel: "branch"
+        digital:
+          mobile_banking: 0.85
+          ecommerce: 0.65
+
+      - id: MR008
+        title: "Cadre Supérieur / Manager (Amérique du Nord - USA/Canada)"
+        weight: 0.07
+        sector: "Management"
+        salary:
+          min_mad: 50000
+          max_mad: 140000
+          mean_mad: 82000
+          std_mad: 22000
+          distribution: "lognormal"
+          salary_frequency: monthly
+        employment:
+          type: employee
+          contract: cdi
+          stability: 0.92
+          employer_type: "Private"
+        banking:
+          salary_transfer_probability: 0.95
+          cash_income_probability: 0.00
+          loan_eligibility: 0.86
+          overdraft_risk: 0.05
+          primary_banking_channel: "mobile"
+        digital:
+          mobile_banking: 0.96
+          ecommerce: 0.92
+
+      - id: MR009
+        title: "Chauffeur de Taxi / Transport VTC (Europe)"
+        weight: 0.06
+        sector: "Transportation"
+        salary:
+          min_mad: 15000
+          max_mad: 32000
+          mean_mad: 22000
+          std_mad: 4500
+          distribution: "normal"
+          salary_frequency: monthly
+        employment:
+          type: self_employed
+          contract: independant
+          stability: 0.80
+          employer_type: "Solo"
+        banking:
+          salary_transfer_probability: 0.70
+          cash_income_probability: 0.30
+          loan_eligibility: 0.68
+          overdraft_risk: 0.18
+          primary_banking_channel: "atm"
+        digital:
+          mobile_banking: 0.88
+          ecommerce: 0.50
+
+      - id: MR010
+        title: "Professeur / Chercheur Universitaire (Europe/Amérique)"
+        weight: 0.03
+        sector: "Education"
+        salary:
+          min_mad: 28000
+          max_mad: 60000
+          mean_mad: 41000
+          std_mad: 7000
+          distribution: "normal"
+          salary_frequency: monthly
+        employment:
+          type: employee
+          contract: titulaire_academique
+          stability: 0.97
+          employer_type: "State"
+        banking:
+          salary_transfer_probability: 1.00
+          cash_income_probability: 0.00
+          loan_eligibility: 0.90
+          overdraft_risk: 0.04
+          primary_banking_channel: "mobile"
+        digital:
+          mobile_banking: 0.92
+          ecommerce: 0.78
+  RETIREE:
+
+    description: "Pensioners and retirees from public and private sectors, receiving recurring monthly pensions with age-defined banking constraints."
+
+    professions:
+
+      - id: RT001
+        title: "Retraité de l'Enseignement Public (CMR)"
+        weight: 0.22
+        sector: "Education"
+        salary:
+          min_mad: 4500
+          max_mad: 12000
+          mean_mad: 7500
+          std_mad: 1400
+          distribution: "normal"
+          salary_frequency: monthly
+        employment:
+          type: retiree
+          contract: retraite_cmr
+          stability: 1.00
+          employer_type: "CMR"
+        banking:
+          salary_transfer_probability: 1.00
+          cash_income_probability: 0.00
+          loan_eligibility: 0.55
+          overdraft_risk: 0.10
+          primary_banking_channel: "atm"
+        digital:
+          mobile_banking: 0.35
+          ecommerce: 0.08
+
+      - id: RT002
+        title: "Retraité du Secteur Privé (CNSS - Plafonné)"
+        weight: 0.25
+        sector: "Private_Sector"
+        salary:
+          min_mad: 1500
+          max_mad: 6000
+          mean_mad: 3800
+          std_mad: 900
+          distribution: "normal"
+          salary_frequency: monthly
+        employment:
+          type: retiree
+          contract: retraite_cnss
+          stability: 1.00
+          employer_type: "CNSS"
+        banking:
+          salary_transfer_probability: 1.00
+          cash_income_probability: 0.02
+          loan_eligibility: 0.35
+          overdraft_risk: 0.22
+          primary_banking_channel: "branch"
+        digital:
+          mobile_banking: 0.20
+          ecommerce: 0.04
+
+      - id: RT003
+        title: "Retraité Cadre Supérieur (CNSS + CIMR)"
+        weight: 0.08
+        sector: "Management"
+        salary:
+          min_mad: 12000
+          max_mad: 38000
+          mean_mad: 21000
+          std_mad: 5500
+          distribution: "lognormal"
+          salary_frequency: monthly
+        employment:
+          type: retiree
+          contract: retraite_cadre
+          stability: 0.99
+          employer_type: "CIMR"
+        banking:
+          salary_transfer_probability: 1.00
+          cash_income_probability: 0.00
+          loan_eligibility: 0.65
+          overdraft_risk: 0.04
+          primary_banking_channel: "branch"
+        digital:
+          mobile_banking: 0.65
+          ecommerce: 0.25
+
+      - id: RT004
+        title: "Retraité de l'Administration Centrale (CMR)"
+        weight: 0.14
+        sector: "Administration"
+        salary:
+          min_mad: 5500
+          max_mad: 16000
+          mean_mad: 9800
+          std_mad: 1800
+          distribution: "normal"
+          salary_frequency: monthly
+        employment:
+          type: retiree
+          contract: retraite_cmr
+          stability: 1.00
+          employer_type: "CMR"
+        banking:
+          salary_transfer_probability: 1.00
+          cash_income_probability: 0.00
+          loan_eligibility: 0.58
+          overdraft_risk: 0.08
+          primary_banking_channel: "atm"
+        digital:
+          mobile_banking: 0.42
+          ecommerce: 0.10
+
+      - id: RT005
+        title: "Retraité d'Entreprise Publique (RCAR - OCP/ONEP)"
+        weight: 0.07
+        sector: "Energy"
+        salary:
+          min_mad: 6000
+          max_mad: 22000
+          mean_mad: 11500
+          std_mad: 3200
+          distribution: "lognormal"
+          salary_frequency: monthly
+        employment:
+          type: retiree
+          contract: retraite_rcar
+          stability: 1.00
+          employer_type: "RCAR"
+        banking:
+          salary_transfer_probability: 1.00
+          cash_income_probability: 0.00
+          loan_eligibility: 0.60
+          overdraft_risk: 0.06
+          primary_banking_channel: "atm"
+        digital:
+          mobile_banking: 0.50
+          ecommerce: 0.15
+
+      - id: RT006
+        title: "Ancien Militaire / Forces Armées (CMR)"
+        weight: 0.10
+        sector: "Security"
+        salary:
+          min_mad: 4000
+          max_mad: 14000
+          mean_mad: 6800
+          std_mad: 1500
+          distribution: "normal"
+          salary_frequency: monthly
+        employment:
+          type: retiree
+          contract: retraite_militaire
+          stability: 1.00
+          employer_type: "CMR"
+        banking:
+          salary_transfer_probability: 1.00
+          cash_income_probability: 0.00
+          loan_eligibility: 0.50
+          overdraft_risk: 0.15
+          primary_banking_channel: "atm"
+        digital:
+          mobile_banking: 0.25
+          ecommerce: 0.05
+
+      - id: RT007
+        title: "Bénéficiaire de Pension de Réversion (Veuve)"
+        weight: 0.08
+        sector: "Social_Support"
+        salary:
+          min_mad: 1000
+          max_mad: 5000
+          mean_mad: 2400
+          std_mad: 600
+          distribution: "normal"
+          salary_frequency: monthly
+        employment:
+          type: retiree
+          contract: reversion
+          stability: 1.00
+          employer_type: "CNSS"
+        banking:
+          salary_transfer_probability: 1.00
+          cash_income_probability: 0.00
+          loan_eligibility: 0.20
+          overdraft_risk: 0.28
+          primary_banking_channel: "branch"
+        digital:
+          mobile_banking: 0.12
+          ecommerce: 0.02
+
+      - id: RT008
+        title: "Retraité du Corps Médical Public (CMR)"
+        weight: 0.03
+        sector: "Healthcare"
+        salary:
+          min_mad: 9000
+          max_mad: 22000
+          mean_mad: 14500
+          std_mad: 2800
+          distribution: "normal"
+          salary_frequency: monthly
+        employment:
+          type: retiree
+          contract: retraite_cmr
+          stability: 1.00
+          employer_type: "CMR"
+        banking:
+          salary_transfer_probability: 1.00
+          cash_income_probability: 0.00
+          loan_eligibility: 0.62
+          overdraft_risk: 0.05
+          primary_banking_channel: "branch"
+        digital:
+          mobile_banking: 0.58
+          ecommerce: 0.18
+
+      - id: RT009
+        title: "Retraité de Banque / Secteur Financier"
+        weight: 0.02
+        sector: "Finance"
+        salary:
+          min_mad: 8000
+          max_mad: 30000
+          mean_mad: 16000
+          std_mad: 4500
+          distribution: "lognormal"
+          salary_frequency: monthly
+        employment:
+          type: retiree
+          contract: retraite_interne
+          stability: 0.99
+          employer_type: "CIMR"
+        banking:
+          salary_transfer_probability: 1.00
+          cash_income_probability: 0.00
+          loan_eligibility: 0.70
+          overdraft_risk: 0.03
+          primary_banking_channel: "mobile"
+        digital:
+          mobile_banking: 0.72
+          ecommerce: 0.30
+
+      - id: RT010
+        title: "Retraité Ouvrier Agricole / Mineur"
+        weight: 0.01
+        sector: "Agriculture"
+        salary:
+          min_mad: 12000
+          max_mad: 4500
+          mean_mad: 2200
+          std_mad: 500
+          distribution: "normal"
+          salary_frequency: monthly
+        employment:
+          type: retiree
+          contract: regime_specifique
+          stability: 0.98
+          employer_type: "CNSS"
+        banking:
+          salary_transfer_probability: 1.00
+          cash_income_probability: 0.05
+          loan_eligibility: 0.15
+          overdraft_risk: 0.30
+          primary_banking_channel: "branch"
+        digital:
+          mobile_banking: 0.10
+          ecommerce: 0.01
+  
+  YOUNG_PROFESSIONAL:
+
+    description: "Recent graduates and early-career salaried workers (0-5 years experience) in the formal private sector, characterized by tech-savvy behavior, high mobile adoption, and emerging credit profiles."
+
+    professions:
+
+      - id: YP001
+        title: "Ingénieur Logiciel Junior (Tech / Offshoring)"
+        weight: 0.18
+        sector: "Technology"
+        salary:
+          min_mad: 8000
+          max_mad: 16000
+          mean_mad: 11500
+          std_mad: 1800
+          distribution: "normal"
+          salary_frequency: monthly
+        employment:
+          type: employee
+          contract: cdi
+          stability: 0.88
+          employer_type: "Private"
+        banking:
+          salary_transfer_probability: 1.00
+          cash_income_probability: 0.00
+          loan_eligibility: 0.75
+          overdraft_risk: 0.20
+          primary_banking_channel: "mobile"
+        digital:
+          mobile_banking: 0.95
+          ecommerce: 0.75
+
+      - id: YP002
+        title: "Conseiller Clientèle (Centre d'Appels / BPO)"
+        weight: 0.22
+        sector: "Services"
+        salary:
+          min_mad: 4200
+          max_mad: 7500
+          mean_mad: 5400
+          std_mad: 800
+          distribution: "normal"
+          salary_frequency: monthly
+        employment:
+          type: employee
+          contract: cdi
+          stability: 0.65
+          employer_type: "Private"
+        banking:
+          salary_transfer_probability: 0.98
+          cash_income_probability: 0.02
+          loan_eligibility: 0.50
+          overdraft_risk: 0.35
+          primary_banking_channel: "atm"
+        digital:
+          mobile_banking: 0.85
+          ecommerce: 0.50
+
+      - id: YP003
+        title: "Chargé de Clientèle (Secteur Bancaire)"
+        weight: 0.10
+        sector: "Finance"
+        salary:
+          min_mad: 5500
+          max_mad: 9500
+          mean_mad: 7200
+          std_mad: 1000
+          distribution: "normal"
+          salary_frequency: monthly
+        employment:
+          type: employee
+          contract: cdi
+          stability: 0.90
+          employer_type: "Private"
+        banking:
+          salary_transfer_probability: 1.00
+          cash_income_probability: 0.00
+          loan_eligibility: 0.82
+          overdraft_risk: 0.15
+          primary_banking_channel: "mobile"
+        digital:
+          mobile_banking: 0.92
+          ecommerce: 0.60
+
+      - id: YP004
+        title: "Auditeur / Consultant Junior (Big Four / Cabinet)"
+        weight: 0.08
+        sector: "Consulting"
+        salary:
+          min_mad: 8500
+          max_mad: 16000
+          mean_mad: 11000
+          std_mad: 1800
+          distribution: "normal"
+          salary_frequency: monthly
+        employment:
+          type: employee
+          contract: cdi
+          stability: 0.85
+          employer_type: "Private"
+        banking:
+          salary_transfer_probability: 1.00
+          cash_income_probability: 0.00
+          loan_eligibility: 0.78
+          overdraft_risk: 0.22
+          primary_banking_channel: "mobile"
+        digital:
+          mobile_banking: 0.96
+          ecommerce: 0.80
+
+      - id: YP005
+        title: "Ingénieur Production Junior (Automobile / Aéronautique)"
+        weight: 0.09
+        sector: "Engineering"
+        salary:
+          min_mad: 7500
+          max_mad: 13500
+          mean_mad: 9800
+          std_mad: 1300
+          distribution: "normal"
+          salary_frequency: monthly
+        employment:
+          type: employee
+          contract: cdi
+          stability: 0.88
+          employer_type: "Private"
+        banking:
+          salary_transfer_probability: 1.00
+          cash_income_probability: 0.00
+          loan_eligibility: 0.76
+          overdraft_risk: 0.18
+          primary_banking_channel: "mobile"
+        digital:
+          mobile_banking: 0.88
+          ecommerce: 0.55
+
+      - id: YP006
+        title: "Chargé de Marketing Digital / Community Manager"
+        weight: 0.08
+        sector: "Marketing"
+        salary:
+          min_mad: 5000
+          max_mad: 10000
+          mean_mad: 6800
+          std_mad: 1100
+          distribution: "normal"
+          salary_frequency: monthly
+        employment:
+          type: employee
+          contract: cdi
+          stability: 0.75
+          employer_type: "Private"
+        banking:
+          salary_transfer_probability: 0.95
+          cash_income_probability: 0.05
+          loan_eligibility: 0.55
+          overdraft_risk: 0.30
+          primary_banking_channel: "mobile"
+        digital:
+          mobile_banking: 0.94
+          ecommerce: 0.70
+
+      - id: YP007
+        title: "Commercial Terrain / Délégué Médical"
+        weight: 0.07
+        sector: "Sales"
+        salary:
+          min_mad: 6000
+          max_mad: 14000
+          mean_mad: 8800
+          std_mad: 2000
+          distribution: "lognormal"
+          salary_frequency: monthly
+        employment:
+          type: employee
+          contract: cdi
+          stability: 0.80
+          employer_type: "Private"
+        banking:
+          salary_transfer_probability: 0.98
+          cash_income_probability: 0.00
+          loan_eligibility: 0.70
+          overdraft_risk: 0.25
+          primary_banking_channel: "mobile"
+        digital:
+          mobile_banking: 0.90
+          ecommerce: 0.62
+
+      - id: YP008
+        title: "Comptable Junior (PME / Cabinet)"
+        weight: 0.08
+        sector: "Finance"
+        salary:
+          min_mad: 4500
+          max_mad: 8500
+          mean_mad: 6000
+          std_mad: 900
+          distribution: "normal"
+          salary_frequency: monthly
+        employment:
+          type: employee
+          contract: cdi
+          stability: 0.85
+          employer_type: "Private"
+        banking:
+          salary_transfer_probability: 1.00
+          cash_income_probability: 0.00
+          loan_eligibility: 0.65
+          overdraft_risk: 0.20
+          primary_banking_channel: "atm"
+        digital:
+          mobile_banking: 0.80
+          ecommerce: 0.45
+
+      - id: YP009
+        title: "Chargé de Recrutement / RH Junior"
+        weight: 0.06
+        sector: "HR"
+        salary:
+          min_mad: 5000
+          max_mad: 9000
+          mean_mad: 6700
+          std_mad: 1000
+          distribution: "normal"
+          salary_frequency: monthly
+        employment:
+          type: employee
+          contract: cdi
+          stability: 0.82
+          employer_type: "Private"
+        banking:
+          salary_transfer_probability: 1.00
+          cash_income_probability: 0.00
+          loan_eligibility: 0.68
+          overdraft_risk: 0.24
+          primary_banking_channel: "mobile"
+        digital:
+          mobile_banking: 0.88
+          ecommerce: 0.58
+
+      - id: YP010
+        title: "Administrateur Systèmes et Réseaux Junior"
+        weight: 0.04
+        sector: "Technology"
+        salary:
+          min_mad: 6500
+          max_mad: 12000
+          mean_mad: 8500
+          std_mad: 1200
+          distribution: "normal"
+          salary_frequency: monthly
+        employment:
+          type: employee
+          contract: cdi
+          stability: 0.86
+          employer_type: "Private"
+        banking:
+          salary_transfer_probability: 1.00
+          cash_income_probability: 0.00
+          loan_eligibility: 0.72
+          overdraft_risk: 0.18
+          primary_banking_channel: "mobile"
+        digital:
+          mobile_banking: 0.93
+          ecommerce: 0.68
+  
+  
+
+  FEMME_FOYER:
+    description: "Homemakers with limited or no independent income, low banking activity."
+    professions:
+      - id: FF001
+        title: "Femme au Foyer"
+        weight: 1.00
+        sector: "None"
+        salary:
+          min_mad: 0
+          max_mad: 2000
+          mean_mad: 500
+          std_mad: 400
+          distribution: "lognormal"
+          salary_frequency: monthly
+        employment:
+          type: unemployed
+          contract: none
+          stability: 1.00
+          employer_type: "None"
+        banking:
+          salary_transfer_probability: 0.10
+          cash_income_probability: 0.90
+          loan_eligibility: 0.05
+          overdraft_risk: 0.20
+          primary_banking_channel: "branch"
+        digital:
+          mobile_banking: 0.15
+          ecommerce: 0.05
+
+  ETUDIANT:
+    description: "University and higher education students, very low income, high digital engagement."
+    professions:
+      - id: ET001
+        title: "Etudiant Universite Publique"
+        weight: 0.55
+        sector: "Education"
+        salary:
+          min_mad: 500
+          max_mad: 1500
+          mean_mad: 900
+          std_mad: 300
+          distribution: "normal"
+          salary_frequency: monthly
+        employment:
+          type: student
+          contract: none
+          stability: 1.00
+          employer_type: "None"
+        banking:
+          salary_transfer_probability: 0.05
+          cash_income_probability: 0.95
+          loan_eligibility: 0.02
+          overdraft_risk: 0.30
+          primary_banking_channel: "mobile"
+        digital:
+          mobile_banking: 0.80
+          ecommerce: 0.65
+
+      - id: ET002
+        title: "Etudiant Ecole Privee"
+        weight: 0.30
+        sector: "Education"
+        salary:
+          min_mad: 1000
+          max_mad: 2500
+          mean_mad: 1700
+          std_mad: 400
+          distribution: "normal"
+          salary_frequency: monthly
+        employment:
+          type: student
+          contract: none
+          stability: 1.00
+          employer_type: "None"
+        banking:
+          salary_transfer_probability: 0.15
+          cash_income_probability: 0.85
+          loan_eligibility: 0.05
+          overdraft_risk: 0.25
+          primary_banking_channel: "mobile"
+        digital:
+          mobile_banking: 0.92
+          ecommerce: 0.80
+
+      - id: ET003
+        title: "Etudiant Stagiaire Remunere"
+        weight: 0.15
+        sector: "Internship"
+        salary:
+          min_mad: 1500
+          max_mad: 3000
+          mean_mad: 2200
+          std_mad: 350
+          distribution: "normal"
+          salary_frequency: monthly
+        employment:
+          type: intern
+          contract: stage
+          stability: 0.40
+          employer_type: "PME"
+        banking:
+          salary_transfer_probability: 0.50
+          cash_income_probability: 0.50
+          loan_eligibility: 0.08
+          overdraft_risk: 0.35
+          primary_banking_channel: "mobile"
+        digital:
+          mobile_banking: 0.88
+          ecommerce: 0.70

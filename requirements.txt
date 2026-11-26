@@ -1,0 +1,56 @@
+# Core data
+
+numpy==2.5.0
+pandas==3.0.4
+pyarrow==25.0.0
+python-dateutil==2.9.0.post0
+narwhals==2.24.0
+
+# Scientific computing
+
+scipy==1.18.0
+
+# Synthetic data generation
+
+Faker==40.23.0
+
+# ML
+
+scikit-learn==1.9.0
+xgboost==3.4.0
+lightgbm==4.7.0
+joblib==1.5.3
+
+# PostgreSQL
+
+SQLAlchemy==2.0.51
+psycopg2-binary==2.9.12
+greenlet==3.5.4
+
+# Config / utils
+
+PyYAML==6.0.3
+python-dotenv==1.2.2
+psutil==7.2.2
+
+# Transitive
+
+six==1.17.0
+threadpoolctl==3.6.0
+typing_extensions==4.16.0
+
+# Visualisation
+
+matplotlib==3.7.2
+
+# Tuning
+
+optuna==4.9.0
+
+# Explainability
+
+shap==0.52.0
+
+# Desktop application
+
+PySide6==6.9.2

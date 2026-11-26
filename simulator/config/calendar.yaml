@@ -1,0 +1,169 @@
+calendar:
+
+  simulation_period:
+    start_date: "2025-01-01"
+    end_date: "2025-12-31"
+    n_months: 12
+
+  weekend:
+    days: ["Saturday", "Sunday"]
+    bank_closed: true
+
+  public_holidays_2025:
+    # Fixed civil and national holidays
+    - date: "2025-01-01"
+      name: "Nouvel An"
+      type: civil
+    - date: "2025-01-11"
+      name: "Manifeste de l'Independance"
+      type: civil
+    - date: "2025-01-14"
+      name: "Nouvel An Amazigh (Yennayer)"
+      type: civil
+    - date: "2025-05-01"
+      name: "Fete du Travail"
+      type: civil
+    - date: "2025-07-30"
+      name: "Fete du Trone"
+      type: civil
+    - date: "2025-08-14"
+      name: "Recuperation de Oued Eddahab"
+      type: civil
+    - date: "2025-08-20"
+      name: "Revolution du Roi et du Peuple"
+      type: civil
+    - date: "2025-08-21"
+      name: "Fete de la Jeunesse"
+      type: civil
+    - date: "2025-10-31"
+      name: "Fete de l'Unite (Aid Al Wahda)"
+      type: civil
+    - date: "2025-11-06"
+      name: "Anniversaire de la Marche Verte"
+      type: civil
+    - date: "2025-11-18"
+      name: "Fete de l'Independance"
+      type: civil
+    # Religious holidays (lunar calendar, approximate / officially confirmed for 2025)
+    - date: "2025-03-30"
+      name: "Aid Al-Fitr (jour 1)"
+      type: religious
+    - date: "2025-03-31"
+      name: "Aid Al-Fitr (jour 2)"
+      type: religious
+    - date: "2025-06-06"
+      name: "Aid Al-Adha (jour 1)"
+      type: religious
+    - date: "2025-06-07"
+      name: "Aid Al-Adha (jour 2)"
+      type: religious
+    - date: "2025-06-26"
+      name: "1er Moharram (Nouvel An Hegirien)"
+      type: religious
+    - date: "2025-09-04"
+      name: "Aid Al Mawlid"
+      type: religious
+
+  public_holidays_2026:
+    - date: "2026-01-01"
+      name: "Nouvel An"
+      type: civil
+    - date: "2026-01-11"
+      name: "Manifeste de l'Independance"
+      type: civil
+    - date: "2026-01-14"
+      name: "Nouvel An Amazigh (Yennayer)"
+      type: civil
+    - date: "2026-05-01"
+      name: "Fete du Travail"
+      type: civil
+    - date: "2026-07-30"
+      name: "Fete du Trone"
+      type: civil
+    - date: "2026-08-14"
+      name: "Recuperation de Oued Eddahab"
+      type: civil
+    - date: "2026-08-20"
+      name: "Revolution du Roi et du Peuple"
+      type: civil
+    - date: "2026-08-21"
+      name: "Fete de la Jeunesse"
+      type: civil
+    - date: "2026-10-31"
+      name: "Fete de l'Unite (Aid Al Wahda)"
+      type: civil
+    - date: "2026-11-06"
+      name: "Anniversaire de la Marche Verte"
+      type: civil
+    - date: "2026-11-18"
+      name: "Fete de l'Independance"
+      type: civil
+    - date: "2026-03-20"
+      name: "Aid Al-Fitr (jour 1)"
+      type: religious
+    - date: "2026-03-21"
+      name: "Aid Al-Fitr (jour 2)"
+      type: religious
+    - date: "2026-05-27"
+      name: "Aid Al-Adha (jour 1)"
+      type: religious
+    - date: "2026-05-28"
+      name: "Aid Al-Adha (jour 2)"
+      type: religious
+    - date: "2026-06-17"
+      name: "1er Moharram (Nouvel An Hegirien)"
+      type: religious
+    - date: "2026-08-26"
+      name: "Aid Al Mawlid"
+      type: religious
+
+  ramadan_2025:
+    start_date: "2025-03-01"
+    end_date: "2025-03-29"
+    effects:
+      atm_usage_multiplier: 1.4
+      pos_usage_multiplier: 1.6
+      branch_hours_reduced: true
+      working_hours: "09:00-15:00"
+      spending_spike_days_before_eid: 5
+      spending_spike_multiplier: 2.2
+
+  ramadan_2026:
+    start_date: "2026-02-19"
+    end_date: "2026-03-19"
+    effects:
+      atm_usage_multiplier: 1.4
+      pos_usage_multiplier: 1.6
+      branch_hours_reduced: true
+      working_hours: "09:00-15:00"
+      spending_spike_days_before_eid: 5
+      spending_spike_multiplier: 2.2
+
+  back_to_school:
+    period: "08-15_to_09-15"
+    effects:
+      pos_usage_multiplier: 1.3
+      withdrawal_multiplier: 1.25
+      affected_personas: [MASS_MARKET, PRIVATE_EMPLOYEE, PUBLIC_EMPLOYEE, FEMME_FOYER]
+
+  summer_low_activity:
+    period: "07-01_to_08-31"
+    effects:
+      transaction_volume_multiplier: 0.85
+      affected_segment: MASS
+
+  salary_processing_window:
+    description: "Days at month-end when most salary transfers are processed by the bank's batch system."
+    start_day: 26
+    end_day: 30
+    weekend_adjustment: "shift_to_previous_business_day"
+
+  branch_hours:
+    standard:
+      open: "08:30"
+      close: "16:30"
+      days: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"]
+    ramadan:
+      open: "09:00"
+      close: "15:00"
+      days: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"]

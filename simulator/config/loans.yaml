@@ -1,0 +1,122 @@
+loan_types:
+
+  CREDIT_IMMOBILIER:
+    label: "Credit Immobilier"
+    description: "Mortgage loan for property purchase, longest duration, lowest relative rate."
+    durations_months: [120, 180, 240, 300]
+    interest_rate_by_persona:
+      PUBLIC_EMPLOYEE: 0.0518
+      PRIVATE_EMPLOYEE: 0.0550
+      RETIREE: 0.0515
+      MERCHANT: 0.0568
+      MOROCCAN_RESIDENT_ABROAD: 0.0540
+    interest_rate_default: 0.0550
+    amount_range_mad:
+      min: 300000
+      max: 3000000
+    max_debt_ratio: 0.45
+    max_debt_ratio_high_income: 0.50
+    high_income_threshold_mad: 20000
+    down_payment_ratio_min: 0.10
+    down_payment_ratio_min_mre: 0.20
+    insurance_rate_annual: 0.0043
+    eligible_personas:
+      - PUBLIC_EMPLOYEE
+      - PRIVATE_EMPLOYEE
+      - RETIREE
+      - MERCHANT
+      - MOROCCAN_RESIDENT_ABROAD
+
+  CREDIT_CONSOMMATION:
+    label: "Credit a la Consommation"
+    description: "Personal consumer loan, shorter duration, used for general purchases."
+    durations_months: [12, 24, 36, 48, 60, 72]
+    interest_rate_default: 0.075
+    interest_rate_range:
+      min: 0.060
+      max: 0.095
+    amount_range_mad:
+      min: 10000
+      max: 200000
+    max_debt_ratio: 0.40
+    eligible_personas:
+      - MASS_MARKET
+      - PRIVATE_EMPLOYEE
+      - PUBLIC_EMPLOYEE
+      - MERCHANT
+      - YOUNG_PROFESSIONAL
+      - RETIREE
+
+  CREDIT_AUTO:
+    label: "Credit Auto"
+    description: "Vehicle financing loan."
+    durations_months: [12, 24, 36, 48, 60, 84]
+    interest_rate_default: 0.065
+    interest_rate_range:
+      min: 0.055
+      max: 0.080
+    amount_range_mad:
+      min: 50000
+      max: 400000
+    max_debt_ratio: 0.40
+    down_payment_ratio_min: 0.20
+    eligible_personas:
+      - PRIVATE_EMPLOYEE
+      - PUBLIC_EMPLOYEE
+      - MERCHANT
+      - YOUNG_PROFESSIONAL
+
+  CREDIT_EQUIPEMENT_PROFESSIONNEL:
+    label: "Credit Equipement Professionnel"
+    description: "Business equipment financing for merchants and self-employed."
+    durations_months: [12, 24, 36, 48, 60]
+    interest_rate_default: 0.070
+    interest_rate_range:
+      min: 0.060
+      max: 0.085
+    amount_range_mad:
+      min: 30000
+      max: 1500000
+    max_debt_ratio: 0.45
+    eligible_personas:
+      - MERCHANT
+
+global_rules:
+  max_conventional_rate_ceiling: 0.1336
+  description_ceiling: "Bank Al-Maghrib regulatory max conventional interest rate, April 2025 to March 2026."
+
+  loan_attribution_probability:
+    description: "Probability a customer of this persona holds at least one active loan, derived from loan_eligibility in professions.yaml and typical Moroccan household debt levels."
+    MASS_MARKET: 0.12
+    PRIVATE_EMPLOYEE: 0.38
+    PUBLIC_EMPLOYEE: 0.45
+    MERCHANT: 0.30
+    MOROCCAN_RESIDENT_ABROAD: 0.25
+    RETIREE: 0.15
+    YOUNG_PROFESSIONAL: 0.10
+    FEMME_FOYER: 0.03
+    ETUDIANT: 0.01
+
+  loan_type_mix_by_persona:
+    description: "Relative weight of each loan type for personas eligible for multiple types."
+    PRIVATE_EMPLOYEE: { CREDIT_IMMOBILIER: 0.45, CREDIT_CONSOMMATION: 0.35, CREDIT_AUTO: 0.20 }
+    PUBLIC_EMPLOYEE: { CREDIT_IMMOBILIER: 0.55, CREDIT_CONSOMMATION: 0.30, CREDIT_AUTO: 0.15 }
+    MASS_MARKET: { CREDIT_CONSOMMATION: 1.0 }
+    MERCHANT: { CREDIT_IMMOBILIER: 0.25, CREDIT_CONSOMMATION: 0.20, CREDIT_AUTO: 0.15, CREDIT_EQUIPEMENT_PROFESSIONNEL: 0.40 }
+    MOROCCAN_RESIDENT_ABROAD: { CREDIT_IMMOBILIER: 0.80, CREDIT_CONSOMMATION: 0.20 }
+    RETIREE: { CREDIT_IMMOBILIER: 0.30, CREDIT_CONSOMMATION: 0.70 }
+    YOUNG_PROFESSIONAL: { CREDIT_CONSOMMATION: 0.65, CREDIT_AUTO: 0.35 }
+
+  default_risk:
+    description: "Probability of having at least one unpaid installment, used to simulate MNT_IMPAYES realism."
+    base_unpaid_probability: 0.05
+    persona_multiplier:
+      MASS_MARKET: 1.8
+      PRIVATE_EMPLOYEE: 0.7
+      PUBLIC_EMPLOYEE: 0.4
+      MERCHANT: 1.5
+      MOROCCAN_RESIDENT_ABROAD: 0.5
+      RETIREE: 0.6
+      YOUNG_PROFESSIONAL: 1.4
+      FEMME_FOYER: 1.2
+      ETUDIANT: 1.0

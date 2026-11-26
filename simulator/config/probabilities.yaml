@@ -1,0 +1,46 @@
+# Global probability constants shared across generators.
+# Persona-specific overrides live in personas.yaml; these are fallback/global defaults.
+
+probabilities:
+
+  account_ownership:
+    has_secondary_account_default: 0.30
+    has_credit_card_default: 0.55
+    has_active_loan_default: 0.18
+
+  transaction_channel_default:
+    atm: 0.35
+    pos: 0.30
+    mobile_app: 0.20
+    branch: 0.10
+    online_banking: 0.05
+
+  contact_data_quality:
+    valid_phone_probability: 0.96
+    valid_email_probability: 0.78
+    consent_marketing_probability: 0.42
+
+  document_completeness:
+    cin_on_file: 0.99
+    proof_of_address_on_file: 0.91
+    proof_of_income_on_file: 0.84
+
+  account_closure:
+    voluntary_closure_base: 0.015
+    dormancy_to_closure_after_months: 24
+    bank_initiated_closure_probability: 0.002
+
+  fraud_flags:
+    base_suspicious_activity_rate: 0.0008
+    velocity_check_trigger_rate: 0.003
+
+  digital_adoption_trend:
+    description: "Annual increase applied to mobile_banking and ecommerce probabilities from professions.yaml."
+    annual_increase_mobile_banking: 0.04
+    annual_increase_ecommerce: 0.05
+
+  data_quality_noise:
+    description: "Used by data_pipeline.py to simulate realistic missingness, not full clean data."
+    missing_email_rate: 0.08
+    missing_secondary_phone_rate: 0.35
+    typo_rate_city_field: 0.01

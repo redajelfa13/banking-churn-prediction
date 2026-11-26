@@ -1,0 +1,102 @@
+segments:
+
+  MASS:
+    label: "Mass Market"
+    description: "Core retail banking segment, standard products, branch and digital self-service."
+    financial_assets_mad:
+      min: 0
+      max: 300000
+    monthly_income_mad:
+      min: 0
+      max: 15000
+    service_model: "branch_self_service"
+    dedicated_advisor: false
+    advisor_ratio_clients: 2500
+    personas:
+      - MASS_MARKET
+      - PRIVATE_EMPLOYEE
+      - PUBLIC_EMPLOYEE
+      - YOUNG_PROFESSIONAL
+      - FEMME_FOYER
+      - ETUDIANT
+      - MERCHANT
+    weight_in_portfolio: 0.82
+
+  MASS_AFFLUENT:
+    label: "Mass Affluent / Clientele Patrimoniale"
+    description: "Higher-income clients with growing savings, eligible for a shared advisor and tailored offers."
+    financial_assets_mad:
+      min: 300000
+      max: 1500000
+    monthly_income_mad:
+      min: 15000
+      max: 40000
+    service_model: "shared_advisor"
+    dedicated_advisor: false
+    advisor_ratio_clients: 400
+    personas:
+      - PRIVATE_EMPLOYEE
+      - PUBLIC_EMPLOYEE
+      - MERCHANT
+      - MOROCCAN_RESIDENT_ABROAD
+      - RETIREE
+    weight_in_portfolio: 0.14
+
+  PRIVATE_BANKING:
+    label: "Banque Privee"
+    description: "High net worth individuals, dedicated wealth manager, investment advisory, estate planning."
+    financial_assets_mad:
+      min: 1500000
+      max: null
+    monthly_income_mad:
+      min: 40000
+      max: null
+    service_model: "dedicated_wealth_manager"
+    dedicated_advisor: true
+    advisor_ratio_clients: 40
+    personas:
+      - MERCHANT
+      - MOROCCAN_RESIDENT_ABROAD
+      - PRIVATE_EMPLOYEE
+    weight_in_portfolio: 0.02
+
+  PROFESSIONNELS:
+    label: "Professionnels / TPE"
+    description: "Self-employed, small business owners, and independent professionals with business banking needs."
+    financial_assets_mad:
+      min: 0
+      max: 2000000
+    monthly_income_mad:
+      min: 0
+      max: null
+    service_model: "business_advisor"
+    dedicated_advisor: false
+    advisor_ratio_clients: 300
+    personas:
+      - MERCHANT
+    weight_in_portfolio: 0.02
+
+# Mapping used to filter the dataset for this project.
+# Only MASS is in scope for the churn + segmentation pipeline (lib_segment == 'Mass').
+project_scope:
+  target_segment: MASS
+  target_personas:
+    - MASS_MARKET
+    - PRIVATE_EMPLOYEE
+    - PUBLIC_EMPLOYEE
+    - YOUNG_PROFESSIONAL
+    - FEMME_FOYER
+    - ETUDIANT
+  rationale: >
+    Mass segment chosen because it represents the largest client volume (82%),
+    is processed via standard self-service channels with no dedicated advisor,
+    and exhibits the most behaviorally diverse churn patterns suitable for
+    predictive modeling. Mass Affluent and Private Banking clients are managed
+    relationally and have negligible attrition, making churn prediction
+    less relevant for those segments.
+
+# Threshold used by churn_engine.py to classify a churner's pre-churn profile
+segment_migration:
+  description: "Probability a client upgrades segment over a 12 month window, used for realism in long-run simulations."
+  mass_to_mass_affluent_probability: 0.015
+  mass_affluent_to_private_probability: 0.008

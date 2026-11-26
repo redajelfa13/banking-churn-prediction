@@ -1,0 +1,30 @@
+nationalities:
+  distribution:
+    Moroccan: 0.975
+    French: 0.006
+    Senegalese: 0.004
+    Spanish: 0.003
+    Algerian: 0.003
+    Tunisian: 0.002
+    Ivorian: 0.002
+    Congolese_DRC: 0.0015
+    Guinean: 0.0015
+    Other_African: 0.0008
+    Other_European: 0.0007
+    Other: 0.0005
+
+  kyc_requirements:
+    Moroccan:
+      id_document: "CIN"
+      requires_residency_proof: false
+    Other:
+      id_document: "Passport"
+      requires_residency_proof: true
+      requires_titre_sejour: true
+
+  flags:
+    is_mre_eligible_nationalities:
+      - Moroccan
+    foreign_resident_account_types:
+      - COMPTE_CONVERTIBLE
+      - COMPTE_DEVISES

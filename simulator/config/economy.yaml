@@ -1,0 +1,64 @@
+economy:
+
+  reference_year: 2025
+
+  macro_indicators:
+    gdp_growth_rate:
+      "2025": 0.044
+      "2026": 0.052
+    inflation_rate:
+      "2025": 0.012
+      "2026": 0.013
+    unemployment_rate:
+      "2025": 0.131
+      "2026": 0.123
+    central_bank_policy_rate: 0.0225
+    public_debt_to_gdp: 0.682
+
+  savings_products_rates:
+    compte_sur_carnet_annual: 0.0270
+    compte_sur_carnet_regulatory_minimum: 0.0191
+    dat_3_months: 0.020
+    dat_6_months: 0.024
+    dat_12_months: 0.029
+    dat_24_months: 0.032
+
+  salary_growth:
+    description: "Annual nominal salary growth applied to persona income ranges across the simulation period."
+    public_sector_annual: 0.030
+    private_sector_annual: 0.025
+    informal_sector_annual: 0.010
+
+  currency:
+    code: MAD
+    symbol: "Dh"
+    eur_to_mad_rate: 10.85
+    usd_to_mad_rate: 9.95
+
+  seasonal_spending_index:
+    description: "Multiplier applied to baseline monthly spending, by month, reflecting Moroccan consumption patterns."
+    "1": 0.95
+    "2": 0.95
+    "3": 1.25
+    "4": 1.05
+    "5": 1.10
+    "6": 1.30
+    "7": 0.90
+    "8": 0.85
+    "9": 1.10
+    "10": 1.00
+    "11": 1.00
+    "12": 1.15
+
+  smig_smag:
+    description: "Minimum wage references used to floor synthetic income generation."
+    smig_monthly_mad: 3422
+    smig_hourly_mad: 16.18
+    smag_daily_mad: 90.85
+
+  remittances_mre:
+    description: "Used to calibrate MRE persona inflows."
+    annual_growth_rate: 0.06
+    average_monthly_transfer_mad: 4500
+    peak_months: [6, 7, 8, 12]
+    peak_multiplier: 1.8

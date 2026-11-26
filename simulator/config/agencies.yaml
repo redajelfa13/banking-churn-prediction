@@ -1,0 +1,49 @@
+agency_defaults:
+  description: "Generated from cities.yaml agency lists. Each agency belongs to exactly one city."
+  staff_count:
+    urban_major: { min: 8, max: 15 }
+    urban_medium: { min: 4, max: 8 }
+    urban_small: { min: 2, max: 4 }
+  advisor_capacity:
+    mass_clients_per_advisor: 2500
+    mass_affluent_clients_per_advisor: 400
+  opening_hours:
+    standard: "08:30-16:30"
+    ramadan: "09:00-15:00"
+
+agencies:
+  AG001: { city: Casablanca, type: urban_major }
+  AG002: { city: Casablanca, type: urban_major }
+  AG003: { city: Casablanca, type: urban_major }
+  AG004: { city: Casablanca, type: urban_major }
+  AG005: { city: Casablanca, type: urban_medium }
+  AG006: { city: Casablanca, type: urban_medium }
+  AG007: { city: Rabat, type: urban_major }
+  AG008: { city: Rabat, type: urban_medium }
+  AG009: { city: Rabat, type: urban_medium }
+  AG010: { city: Sale, type: urban_medium }
+  AG011: { city: Tangier, type: urban_major }
+  AG012: { city: Tangier, type: urban_medium }
+  AG013: { city: Fes, type: urban_major }
+  AG014: { city: Fes, type: urban_medium }
+  AG015: { city: Marrakech, type: urban_major }
+  AG016: { city: Marrakech, type: urban_medium }
+  AG017: { city: Agadir, type: urban_major }
+  AG018: { city: Meknes, type: urban_medium }
+  AG019: { city: Kenitra, type: urban_medium }
+  AG020: { city: Oujda, type: urban_medium }
+  AG021: { city: Tetouan, type: urban_small }
+  AG022: { city: "El Jadida", type: urban_small }
+  AG023: { city: Mohammedia, type: urban_small }
+  AG024: { city: "Beni Mellal", type: urban_small }
+  AG025: { city: Nador, type: urban_small }
+  AG026: { city: Safi, type: urban_small }
+  AG027: { city: Khouribga, type: urban_small }
+  AG028: { city: Larache, type: urban_small }
+  AG029: { city: Essaouira, type: urban_small }
+  AG030: { city: Errachidia, type: urban_small }
+  AG031: { city: Ouarzazate, type: urban_small }
+  AG032: { city: Guelmim, type: urban_small }
+  AG033: { city: Laayoune, type: urban_small }
+  AG034: { city: Dakhla, type: urban_small }
+  AG035: { city: Ifrane, type: urban_small }

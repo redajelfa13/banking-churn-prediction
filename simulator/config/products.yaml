@@ -1,0 +1,181 @@
+products:
+
+  COMPTE_COURANT:
+    label: "Compte Courant"
+    description: "Primary checking account, used for salary deposits, daily transactions, no interest."
+    category: transactional
+    interest_bearing: false
+    opening_deposit_mad: 200
+    maintenance_fee_mad_per_quarter: 75
+    maintenance_fee_frequency: quarterly
+    card_fee_mad_per_year: 150
+    card_type: "Visa Classic"
+    eligible_personas:
+      - MASS_MARKET
+      - PRIVATE_EMPLOYEE
+      - PUBLIC_EMPLOYEE
+      - MERCHANT
+      - YOUNG_PROFESSIONAL
+      - FEMME_FOYER
+      - RETIREE
+    is_primary_account: true
+    overdraft_allowed: true
+    overdraft_fee_rate: 0.12
+
+  COMPTE_CHEQUES:
+    label: "Compte Cheques"
+    description: "Checking account with chequebook access, slightly cheaper tier than Compte Courant."
+    category: transactional
+    interest_bearing: false
+    opening_deposit_mad: 200
+    maintenance_fee_mad_per_quarter: 65
+    maintenance_fee_frequency: quarterly
+    card_fee_mad_per_year: 100
+    card_type: "Visa Electron"
+    eligible_personas:
+      - MASS_MARKET
+      - PRIVATE_EMPLOYEE
+      - PUBLIC_EMPLOYEE
+      - RETIREE
+    is_primary_account: false
+    overdraft_allowed: true
+    overdraft_fee_rate: 0.12
+
+  COMPTE_SUR_CARNET:
+    label: "Compte sur Carnet (CSC)"
+    description: "Regulated passbook savings account, interest set by Bank Al-Maghrib, ceiling 400000 MAD."
+    category: savings
+    interest_bearing: true
+    interest_rate_annual: 0.0270
+    interest_rate_min_regulatory: 0.0191
+    ceiling_mad: 400000
+    withholding_tax_rate_resident: 0.30
+    withholding_tax_rate_mre: 0.10
+    opening_deposit_mad: 100
+    maintenance_fee_mad_per_quarter: 0
+    maintenance_fee_frequency: none
+    card_fee_mad_per_year: 0
+    max_accounts_per_person: 1
+    daily_withdrawal_limit_mad: 2000
+    eligible_personas:
+      - MASS_MARKET
+      - PRIVATE_EMPLOYEE
+      - PUBLIC_EMPLOYEE
+      - MERCHANT
+      - YOUNG_PROFESSIONAL
+      - FEMME_FOYER
+      - RETIREE
+      - ETUDIANT
+    is_primary_account: false
+    overdraft_allowed: false
+
+  DEPOT_A_TERME:
+    label: "Depot a Terme (DAT)"
+    description: "Fixed-term deposit, capital blocked for chosen duration, guaranteed fixed rate."
+    category: savings
+    interest_bearing: true
+    durations_months: [3, 6, 12, 24]
+    interest_rate_by_duration:
+      3: 0.020
+      6: 0.024
+      12: 0.029
+      24: 0.032
+    minimum_deposit_mad: 10000
+    withholding_tax_rate_resident: 0.30
+    withholding_tax_rate_mre: 0.10
+    withholding_tax_rate_nonresident: 0.00
+    early_withdrawal_penalty: true
+    advance_against_dat_allowed: true
+    opening_deposit_mad: 10000
+    maintenance_fee_mad_per_quarter: 0
+    card_fee_mad_per_year: 0
+    eligible_personas:
+      - PRIVATE_EMPLOYEE
+      - PUBLIC_EMPLOYEE
+      - MERCHANT
+      - MOROCCAN_RESIDENT_ABROAD
+      - RETIREE
+    is_primary_account: false
+    overdraft_allowed: false
+
+  COMPTE_MRE:
+    label: "Compte MRE en Dirhams"
+    description: "Dirham account for Moroccans residing abroad, reduced fees, dedicated transfer benefits."
+    category: transactional
+    interest_bearing: false
+    opening_deposit_mad: 200
+    maintenance_fee_mad_per_quarter: 30
+    maintenance_fee_frequency: quarterly
+    card_fee_mad_per_year: 150
+    card_type: "Visa International"
+    annual_package_fee_mad: 180
+    eligible_personas:
+      - MOROCCAN_RESIDENT_ABROAD
+    is_primary_account: true
+    overdraft_allowed: true
+    overdraft_fee_rate: 0.10
+    international_transfer_fee_rate: 0.005
+    international_transfer_fee_min_mad: 100
+
+  COMPTE_CONVERTIBLE:
+    label: "Compte en Dirhams Convertibles"
+    description: "Convertible dirham account funded in foreign currency, allows capital repatriation."
+    category: transactional
+    interest_bearing: false
+    opening_deposit_mad: 500
+    maintenance_fee_mad_per_quarter: 45
+    maintenance_fee_frequency: quarterly
+    card_fee_mad_per_year: 200
+    card_type: "Visa International"
+    eligible_personas:
+      - MOROCCAN_RESIDENT_ABROAD
+    is_primary_account: false
+    overdraft_allowed: false
+
+  COMPTE_DEVISES:
+    label: "Compte en Devises"
+    description: "Foreign currency account, free maintenance, used to hold EUR/USD funds."
+    category: transactional
+    interest_bearing: false
+    opening_deposit_mad: 0
+    maintenance_fee_mad_per_quarter: 0
+    maintenance_fee_frequency: none
+    card_fee_mad_per_year: 0
+    currency_exchange_fee_rate: 0.015
+    currency_exchange_fee_min_mad: 50
+    eligible_personas:
+      - MOROCCAN_RESIDENT_ABROAD
+    is_primary_account: false
+    overdraft_allowed: false
+
+  COMPTE_JEUNE:
+    label: "Pack Jeune / Etudiant"
+    description: "Low-cost youth/student account, reduced fees, digital-first."
+    category: transactional
+    interest_bearing: false
+    opening_deposit_mad: 100
+    maintenance_fee_mad_per_quarter: 15
+    maintenance_fee_frequency: quarterly
+    card_fee_mad_per_year: 60
+    card_type: "Visa Electron Jeune"
+    eligible_personas:
+      - ETUDIANT
+      - YOUNG_PROFESSIONAL
+    is_primary_account: true
+    overdraft_allowed: false
+    age_eligibility:
+      min: 18
+      max: 30
+
+default_account_assignment:
+  primary_account_required: true
+  secondary_savings_probability:
+    MASS_MARKET: 0.25
+    PRIVATE_EMPLOYEE: 0.45
+    PUBLIC_EMPLOYEE: 0.50
+    MERCHANT: 0.40
+    MOROCCAN_RESIDENT_ABROAD: 0.70
+    RETIREE: 0.60
+    YOUNG_PROFESSIONAL: 0.15
+    FEMME_FOYER: 0.20
+    ETUDIANT: 0.10

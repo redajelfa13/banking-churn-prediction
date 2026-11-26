@@ -1,0 +1,448 @@
+personas:
+  MASS_MARKET:
+    weight: 0.22
+    demographics:
+      age:
+        min: 25
+        max: 55
+      gender:
+        M: 0.55
+        F: 0.45
+      income:
+        distribution: lognormal
+        min: 2500
+        max: 4000
+      urban_probability: 0.70
+    family:
+      marital_status:
+        Single: 0.30
+        Married: 0.60
+        Divorced: 0.05
+        Widowed: 0.05
+      children:
+        min: 0
+        max: 5
+    nationality:
+      Moroccan: 0.99
+      Foreign: 0.01
+    flags:
+      owns_house_probability: 0.45
+      mre_probability: 0.03
+      pme_probability: 0.02
+      ppe_probability: 0.01
+    banking:
+      salary_day:
+        start: 28
+        end: 30
+      savings_rate:
+        min: 0.00
+        max: 0.02
+      debt_ratio:
+        min: 0.10
+        max: 0.20
+    behavior:
+      weekly_app_logins:
+        distribution: poisson
+        lambda: 1
+      atm_usage: high
+      pos_usage: low
+      ecommerce_usage: very_low
+      churn_probability: 0.08
+
+  PRIVATE_EMPLOYEE:
+    weight: 0.18
+    demographics:
+      age:
+        min: 25
+        max: 60
+      gender:
+        M: 0.58
+        F: 0.42
+      income:
+        distribution: lognormal
+        min: 4000
+        max: 15000
+      urban_probability: 0.90
+    family:
+      marital_status:
+        Single: 0.35
+        Married: 0.55
+        Divorced: 0.07
+        Widowed: 0.03
+      children:
+        min: 0
+        max: 4
+    nationality:
+      Moroccan: 0.97
+      Foreign: 0.03
+    flags:
+      owns_house_probability: 0.55
+      mre_probability: 0.01
+      pme_probability: 0.03
+      ppe_probability: 0.01
+    banking:
+      salary_day:
+        start: 28
+        end: 30
+      savings_rate:
+        min: 0.05
+        max: 0.15
+      debt_ratio:
+        min: 0.25
+        max: 0.40
+    behavior:
+      weekly_app_logins:
+        distribution: poisson
+        lambda: 4
+      atm_usage: medium
+      pos_usage: high
+      ecommerce_usage: medium
+      churn_probability: 0.04
+
+  PUBLIC_EMPLOYEE:
+    weight: 0.14
+    demographics:
+      age:
+        min: 25
+        max: 62
+      gender:
+        M: 0.50
+        F: 0.50
+      income:
+        distribution: normal
+        min: 5000
+        max: 20000
+      urban_probability: 0.80
+    family:
+      marital_status:
+        Single: 0.25
+        Married: 0.65
+        Divorced: 0.06
+        Widowed: 0.04
+      children:
+        min: 0
+        max: 4
+    nationality:
+      Moroccan: 0.99
+      Foreign: 0.01
+    flags:
+      owns_house_probability: 0.60
+      mre_probability: 0.00
+      pme_probability: 0.01
+      ppe_probability: 0.02
+    banking:
+      salary_day:
+        fixed: 26
+      savings_rate:
+        min: 0.10
+        max: 0.20
+      debt_ratio:
+        min: 0.30
+        max: 0.45
+    behavior:
+      weekly_app_logins:
+        distribution: poisson
+        lambda: 3
+      atm_usage: medium
+      pos_usage: medium
+      ecommerce_usage: medium
+      churn_probability: 0.02
+
+  MERCHANT:
+    weight: 0.12
+    demographics:
+      age:
+        min: 30
+        max: 60
+      gender:
+        M: 0.70
+        F: 0.30
+      income:
+        distribution: lognormal
+        min: 5000
+        max: 40000
+      urban_probability: 0.85
+    family:
+      marital_status:
+        Single: 0.15
+        Married: 0.75
+        Divorced: 0.05
+        Widowed: 0.05
+      children:
+        min: 0
+        max: 6
+    nationality:
+      Moroccan: 0.98
+      Foreign: 0.02
+    flags:
+      owns_house_probability: 0.50
+      mre_probability: 0.01
+      pme_probability: 0.40
+      ppe_probability: 0.01
+    banking:
+      salary_day:
+        start: 1
+        end: 28
+      savings_rate:
+        min: 0.05
+        max: 0.20
+      debt_ratio:
+        min: 0.20
+        max: 0.50
+    behavior:
+      weekly_app_logins:
+        distribution: poisson
+        lambda: 3
+      atm_usage: high
+      pos_usage: medium
+      ecommerce_usage: low
+      churn_probability: 0.06
+
+  MOROCCAN_RESIDENT_ABROAD:
+    weight: 0.08
+    demographics:
+      age:
+        min: 28
+        max: 58
+      gender:
+        M: 0.60
+        F: 0.40
+      income:
+        distribution: lognormal
+        min: 8000
+        max: 50000
+      urban_probability: 0.90
+    family:
+      marital_status:
+        Single: 0.30
+        Married: 0.60
+        Divorced: 0.07
+        Widowed: 0.03
+      children:
+        min: 0
+        max: 3
+    nationality:
+      Moroccan: 1.00
+      Foreign: 0.00
+    flags:
+      owns_house_probability: 0.40
+      mre_probability: 1.00
+      pme_probability: 0.05
+      ppe_probability: 0.00
+    banking:
+      salary_day:
+        start: 1
+        end: 28
+      savings_rate:
+        min: 0.20
+        max: 0.50
+      debt_ratio:
+        min: 0.10
+        max: 0.30
+    behavior:
+      weekly_app_logins:
+        distribution: poisson
+        lambda: 2
+      atm_usage: low
+      pos_usage: low
+      ecommerce_usage: high
+      churn_probability: 0.05
+
+  RETIREE:
+    weight: 0.10
+    demographics:
+      age:
+        min: 60
+        max: 80
+      gender:
+        M: 0.55
+        F: 0.45
+      income:
+        distribution: normal
+        min: 3000
+        max: 8000
+      urban_probability: 0.65
+    family:
+      marital_status:
+        Single: 0.05
+        Married: 0.65
+        Divorced: 0.05
+        Widowed: 0.25
+      children:
+        min: 0
+        max: 6
+    nationality:
+      Moroccan: 0.99
+      Foreign: 0.01
+    flags:
+      owns_house_probability: 0.75
+      mre_probability: 0.02
+      pme_probability: 0.00
+      ppe_probability: 0.02
+    banking:
+      salary_day:
+        fixed: 5
+      savings_rate:
+        min: 0.15
+        max: 0.30
+      debt_ratio:
+        min: 0.00
+        max: 0.05
+    behavior:
+      weekly_app_logins:
+        distribution: poisson
+        lambda: 0.5
+      atm_usage: high
+      pos_usage: low
+      ecommerce_usage: very_low
+      churn_probability: 0.01
+
+  YOUNG_PROFESSIONAL:
+    weight: 0.08
+    demographics:
+      age:
+        min: 22
+        max: 30
+      gender:
+        M: 0.50
+        F: 0.50
+      income:
+        distribution: lognormal
+        min: 2500
+        max: 6000
+      urban_probability: 0.95
+    family:
+      marital_status:
+        Single: 0.80
+        Married: 0.15
+        Divorced: 0.03
+        Widowed: 0.02
+      children:
+        min: 0
+        max: 2
+    nationality:
+      Moroccan: 0.98
+      Foreign: 0.02
+    flags:
+      owns_house_probability: 0.10
+      mre_probability: 0.00
+      pme_probability: 0.02
+      ppe_probability: 0.00
+    banking:
+      salary_day:
+        start: 28
+        end: 30
+      savings_rate:
+        min: 0.00
+        max: 0.05
+      debt_ratio:
+        min: 0.10
+        max: 0.30
+    behavior:
+      weekly_app_logins:
+        distribution: poisson
+        lambda: 7
+      atm_usage: low
+      pos_usage: high
+      ecommerce_usage: high
+      churn_probability: 0.10
+
+  FEMME_FOYER:
+    weight: 0.05
+    demographics:
+      age:
+        min: 25
+        max: 55
+      gender:
+        M: 0.00
+        F: 1.00
+      income:
+        distribution: normal
+        min: 0
+        max: 2000
+      urban_probability: 0.60
+    family:
+      marital_status:
+        Single: 0.05
+        Married: 0.85
+        Divorced: 0.06
+        Widowed: 0.04
+      children:
+        min: 0
+        max: 6
+    nationality:
+      Moroccan: 0.99
+      Foreign: 0.01
+    flags:
+      owns_house_probability: 0.40
+      mre_probability: 0.00
+      pme_probability: 0.00
+      ppe_probability: 0.00
+    banking:
+      salary_day:
+        start: 1
+        end: 28
+      savings_rate:
+        min: 0.05
+        max: 0.15
+      debt_ratio:
+        min: 0.00
+        max: 0.05
+    behavior:
+      weekly_app_logins:
+        distribution: poisson
+        lambda: 0.5
+      atm_usage: medium
+      pos_usage: low
+      ecommerce_usage: very_low
+      churn_probability: 0.04
+
+  ETUDIANT:
+    weight: 0.03
+    demographics:
+      age:
+        min: 18
+        max: 25
+      gender:
+        M: 0.50
+        F: 0.50
+      income:
+        distribution: normal
+        min: 500
+        max: 2000
+      urban_probability: 0.95
+    family:
+      marital_status:
+        Single: 0.98
+        Married: 0.01
+        Divorced: 0.00
+        Widowed: 0.01
+      children:
+        min: 0
+        max: 1
+    nationality:
+      Moroccan: 0.95
+      Foreign: 0.05
+    flags:
+      owns_house_probability: 0.02
+      mre_probability: 0.00
+      pme_probability: 0.00
+      ppe_probability: 0.00
+    banking:
+      salary_day:
+        start: 1
+        end: 28
+      savings_rate:
+        min: 0.00
+        max: 0.01
+      debt_ratio:
+        min: 0.00
+        max: 0.10
+    behavior:
+      weekly_app_logins:
+        distribution: poisson
+        lambda: 5
+      atm_usage: medium
+      pos_usage: medium
+      ecommerce_usage: high
+      churn_probability: 0.12

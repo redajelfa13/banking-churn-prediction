@@ -1,0 +1,1117 @@
+GROCERY:
+  - acronym: "BIM"
+    full_name: "BIM Maroc"
+    market_share_weight: 100
+    allowed_cities: "NATIONWIDE"
+  - acronym: "MRJ"
+    full_name: "Marjane"
+    market_share_weight: 97
+    allowed_cities: "NATIONWIDE"
+  - acronym: "MMK"
+    full_name: "Marjane Market"
+    market_share_weight: 95
+    allowed_cities: "NATIONWIDE"
+  - acronym: "CRF"
+    full_name: "Carrefour"
+    market_share_weight: 92
+    allowed_cities: "NATIONWIDE"
+  - acronym: "CFM"
+    full_name: "Carrefour Market"
+    market_share_weight: 90
+    allowed_cities: "NATIONWIDE"
+  - acronym: "CFE"
+    full_name: "Carrefour Express"
+    market_share_weight: 75
+    allowed_cities: ["Casablanca", "Rabat", "Tangier", "Marrakech", "Agadir", "Fes"]
+  - acronym: "SUP"
+    full_name: "Supeco"
+    market_share_weight: 82
+    allowed_cities: "NATIONWIDE"
+  - acronym: "ATD"
+    full_name: "Atacadao"
+    market_share_weight: 76
+    allowed_cities: ["Casablanca", "Rabat", "Tangier", "Marrakech", "Agadir", "Fes", "Meknes", "Kenitra", "Oujda"]
+  - acronym: "ASA"
+    full_name: "Aswak Assalam"
+    market_share_weight: 80
+    allowed_cities: ["Casablanca", "Rabat", "Tangier", "Marrakech", "Agadir", "Fes", "Meknes", "Kenitra", "Oujda", "Tetouan", "Mohammedia"]
+  - acronym: "KAZ"
+    full_name: "Kazyon Maroc"
+    market_share_weight: 72
+    allowed_cities: ["Casablanca", "Rabat", "Tangier", "Marrakech", "Agadir", "Fes", "Meknes", "Kenitra", "Mohammedia", "Temara", "Sale"]
+  - acronym: "LBL"
+    full_name: "Label'Vie"
+    market_share_weight: 45
+    allowed_cities: ["Casablanca", "Rabat", "Marrakech", "Tangier", "Agadir", "Fes"]
+  - acronym: "ORG"
+    full_name: "Origano Market"
+    market_share_weight: 18
+    allowed_cities: ["Casablanca", "Rabat"]
+  - acronym: "CTM"
+    full_name: "Côté Marché"
+    market_share_weight: 14
+    allowed_cities: ["Casablanca", "Rabat"]
+  - acronym: "LEX"
+    full_name: "U Express Maroc"
+    market_share_weight: 10
+    allowed_cities: ["Casablanca"]
+  - acronym: "LDP"
+    full_name: "Leader Price Maroc"
+    market_share_weight: 8
+    allowed_cities: ["Casablanca"]
+
+APPAREL:
+  - acronym: "LCW"
+    full_name: "LC Waikiki"
+    market_share_weight: 100
+    allowed_cities: ["Casablanca", "Rabat", "Tangier", "Marrakech", "Agadir", "Fes", "Meknes", "Oujda", "Tetouan", "Kenitra"]
+  - acronym: "DFT"
+    full_name: "DeFacto"
+    market_share_weight: 92
+    allowed_cities: ["Casablanca", "Rabat", "Tangier", "Marrakech", "Agadir", "Fes"]
+  - acronym: "MRW"
+    full_name: "Marwa"
+    market_share_weight: 88
+    allowed_cities: ["Casablanca", "Rabat", "Tangier", "Marrakech", "Agadir", "Fes", "Meknes", "Oujda", "Kenitra"]
+  - acronym: "ZAR"
+    full_name: "Zara"
+    market_share_weight: 85
+    allowed_cities: ["Casablanca", "Rabat", "Tangier", "Marrakech"]
+  - acronym: "HNM"
+    full_name: "H&M"
+    market_share_weight: 82
+    allowed_cities: ["Casablanca", "Rabat", "Tangier", "Marrakech"]
+  - acronym: "BSK"
+    full_name: "Bershka"
+    market_share_weight: 75
+    allowed_cities: ["Casablanca", "Rabat", "Tangier", "Marrakech"]
+  - acronym: "PLB"
+    full_name: "Pull&Bear"
+    market_share_weight: 72
+    allowed_cities: ["Casablanca", "Rabat", "Tangier", "Marrakech"]
+  - acronym: "STR"
+    full_name: "Stradivarius"
+    market_share_weight: 70
+    allowed_cities: ["Casablanca", "Rabat", "Tangier", "Marrakech"]
+  - acronym: "OYS"
+    full_name: "Oysho"
+    market_share_weight: 48
+    allowed_cities: ["Casablanca", "Rabat", "Marrakech"]
+  - acronym: "MSB"
+    full_name: "Massimo Dutti"
+    market_share_weight: 52
+    allowed_cities: ["Casablanca", "Rabat", "Marrakech"]
+  - acronym: "BRS"
+    full_name: "Lefties"
+    market_share_weight: 60
+    allowed_cities: ["Casablanca", "Rabat"]
+  - acronym: "KIA"
+    full_name: "Kiabi"
+    market_share_weight: 65
+    allowed_cities: ["Casablanca", "Rabat", "Tangier"]
+  - acronym: "CEL"
+    full_name: "Celio"
+    market_share_weight: 55
+    allowed_cities: ["Casablanca", "Rabat", "Marrakech", "Tangier"]
+  - acronym: "JUL"
+    full_name: "Jules"
+    market_share_weight: 42
+    allowed_cities: ["Casablanca", "Rabat"]
+  - acronym: "SPR"
+    full_name: "Springfield"
+    market_share_weight: 50
+    allowed_cities: ["Casablanca", "Rabat", "Tangier", "Marrakech"]
+  - acronym: "WSC"
+    full_name: "Women'secret"
+    market_share_weight: 45
+    allowed_cities: ["Casablanca", "Rabat", "Marrakech"]
+  - acronym: "MNG"
+    full_name: "Mango"
+    market_share_weight: 62
+    allowed_cities: ["Casablanca", "Rabat", "Tangier", "Marrakech"]
+  - acronym: "GEO"
+    full_name: "GEOX"
+    market_share_weight: 28
+    allowed_cities: ["Casablanca", "Rabat"]
+  - acronym: "ALD"
+    full_name: "Aldo"
+    market_share_weight: 35
+    allowed_cities: ["Casablanca", "Rabat", "Marrakech"]
+  - acronym: "PAR"
+    full_name: "Parfois"
+    market_share_weight: 38
+    allowed_cities: ["Casablanca", "Rabat", "Tangier", "Marrakech"]
+  - acronym: "ACC"
+    full_name: "Accessorize"
+    market_share_weight: 20
+    allowed_cities: ["Casablanca", "Rabat"]
+  - acronym: "BAL"
+    full_name: "Balenciaga Boutique"
+    market_share_weight: 2
+    allowed_cities: ["Casablanca"]
+RESTAURANTS_CAFES:
+  - acronym: "MCD"
+    full_name: "McDonald's Maroc"
+    market_share_weight: 100
+    allowed_cities: ["Casablanca", "Rabat", "Tangier", "Marrakech", "Agadir", "Fes", "Meknes", "Kenitra", "Oujda", "Tetouan", "El Jadida", "Mohammedia", "Bouskoura", "Dar Bouazza"]
+  - acronym: "KFC"
+    full_name: "KFC Maroc"
+    market_share_weight: 88
+    allowed_cities: ["Casablanca", "Rabat", "Tangier", "Marrakech", "Agadir", "Fes"]
+  - acronym: "BKG"
+    full_name: "Burger King Maroc"
+    market_share_weight: 82
+    allowed_cities: ["Casablanca", "Rabat", "Tangier", "Marrakech"]
+  - acronym: "PZH"
+    full_name: "Pizza Hut Maroc"
+    market_share_weight: 78
+    allowed_cities: ["Casablanca", "Rabat", "Tangier", "Marrakech", "Agadir"]
+  - acronym: "DOM"
+    full_name: "Domino's Pizza Maroc"
+    market_share_weight: 72
+    allowed_cities: ["Casablanca", "Rabat", "Marrakech"]
+  - acronym: "SBY"
+    full_name: "Subway Maroc"
+    market_share_weight: 48
+    allowed_cities: ["Casablanca", "Rabat"]
+  - acronym: "VNZ"
+    full_name: "Venezia Ice"
+    market_share_weight: 95
+    allowed_cities: ["Casablanca", "Rabat", "Tangier", "Marrakech", "Agadir", "Fes", "Meknes", "Kenitra", "Oujda", "Tetouan", "El Jadida", "Nador", "Laayoune"]
+  - acronym: "DHB"
+    full_name: "Dahab Coffee"
+    market_share_weight: 90
+    allowed_cities: ["Casablanca", "Rabat", "Tangier", "Marrakech", "Agadir", "Fes", "Meknes", "Kenitra", "Oujda", "Tetouan", "Mohammedia"]
+  - acronym: "PAU"
+    full_name: "Paul Maroc"
+    market_share_weight: 68
+    allowed_cities: ["Casablanca", "Rabat", "Marrakech"]
+  - acronym: "STR"
+    full_name: "Starbucks Maroc"
+    market_share_weight: 62
+    allowed_cities: ["Casablanca", "Rabat", "Marrakech"]
+  - acronym: "CCF"
+    full_name: "Costa Coffee"
+    market_share_weight: 55
+    allowed_cities: ["Casablanca", "Rabat"]
+  - acronym: "SEG"
+    full_name: "Segafredo Zanetti Espresso"
+    market_share_weight: 42
+    allowed_cities: ["Casablanca", "Rabat", "Marrakech"]
+  - acronym: "B14"
+    full_name: "Burger 14"
+    market_share_weight: 48
+    allowed_cities: ["Casablanca", "Rabat", "Tangier"]
+  - acronym: "PMD"
+    full_name: "Pomodoro"
+    market_share_weight: 45
+    allowed_cities: ["Casablanca", "Rabat", "Marrakech", "Tangier"]
+  - acronym: "TDL"
+    full_name: "Tacos de Lyon"
+    market_share_weight: 44
+    allowed_cities: ["Casablanca", "Rabat", "Tangier", "Fes", "Agadir"]
+  - acronym: "OMB"
+    full_name: "Oh My Bun"
+    market_share_weight: 38
+    allowed_cities: ["Casablanca", "Rabat", "Agadir", "Dar Bouazza"]
+  - acronym: "BAG"
+    full_name: "Café Bagatelle"
+    market_share_weight: 36
+    allowed_cities: ["Casablanca", "Rabat"]
+  - acronym: "AMN"
+    full_name: "Amoud"
+    market_share_weight: 82
+    allowed_cities: ["Casablanca", "Rabat", "Tangier", "Marrakech", "Agadir", "Fes", "Meknes", "Kenitra", "Oujda", "Tetouan"]
+  - acronym: "PAT"
+    full_name: "Pâtisserie Bennis Habous"
+    market_share_weight: 20
+    allowed_cities: ["Casablanca"]
+  - acronym: "LEN"
+    full_name: "Paul Le Notre Maroc"
+    market_share_weight: 15
+    allowed_cities: ["Casablanca"]
+FUEL:
+  - acronym: "AFR"
+    full_name: "Afriquia"
+    market_share_weight: 100
+    allowed_cities:
+      - Casablanca
+      - Rabat
+      - Tangier
+      - Marrakech
+      - Agadir
+      - Fes
+      - Meknes
+      - Kenitra
+      - Oujda
+      - Tetouan
+      - Nador
+      - El Jadida
+      - Safi
+      - Beni Mellal
+      - Khouribga
+      - Ouarzazate
+      - Errachidia
+      - Laayoune
+      - Dakhla
+
+  - acronym: "TOT"
+    full_name: "TotalEnergies Maroc"
+    market_share_weight: 95
+    allowed_cities:
+      - Casablanca
+      - Rabat
+      - Tangier
+      - Marrakech
+      - Agadir
+      - Fes
+      - Meknes
+      - Kenitra
+      - Oujda
+      - Tetouan
+      - Nador
+      - El Jadida
+      - Safi
+      - Beni Mellal
+      - Ouarzazate
+      - Errachidia
+      - Laayoune
+      - Dakhla
+
+  - acronym: "SHL"
+    full_name: "Shell Maroc"
+    market_share_weight: 92
+    allowed_cities:
+      - Casablanca
+      - Rabat
+      - Tangier
+      - Marrakech
+      - Agadir
+      - Fes
+      - Meknes
+      - Kenitra
+      - Oujda
+      - Tetouan
+      - Nador
+      - El Jadida
+      - Safi
+      - Laayoune
+
+  - acronym: "WIN"
+    full_name: "Winxo"
+    market_share_weight: 88
+    allowed_cities:
+      - Casablanca
+      - Rabat
+      - Tangier
+      - Marrakech
+      - Agadir
+      - Fes
+      - Meknes
+      - Kenitra
+      - Oujda
+      - Tetouan
+      - Nador
+      - El Jadida
+      - Safi
+      - Beni Mellal
+      - Ouarzazate
+      - Errachidia
+      - Laayoune
+
+  - acronym: "PET"
+    full_name: "Petrom"
+    market_share_weight: 78
+    allowed_cities:
+      - Casablanca
+      - Rabat
+      - Tangier
+      - Marrakech
+      - Agadir
+      - Fes
+      - Meknes
+      - Kenitra
+      - Oujda
+      - Tetouan
+      - Nador
+      - El Jadida
+      - Safi
+      - Beni Mellal
+
+  - acronym: "OLA"
+    full_name: "OLA Energy Maroc"
+    market_share_weight: 70
+    allowed_cities:
+      - Casablanca
+      - Rabat
+      - Tangier
+      - Marrakech
+      - Agadir
+      - Fes
+      - Meknes
+      - Oujda
+      - Laayoune
+
+  - acronym: "SDM"
+    full_name: "SDM"
+    market_share_weight: 40
+    allowed_cities:
+      - Casablanca
+      - Rabat
+      - Tangier
+      - Fes
+      - Meknes
+
+  - acronym: "ZIZ"
+    full_name: "ZIZ"
+    market_share_weight: 28
+    allowed_cities:
+      - Errachidia
+      - Midelt
+      - Rissani
+      - Tinghir
+      - Ouarzazate
+      - Laayoune
+      - Dakhla
+
+  - acronym: "SOM"
+    full_name: "SOMAP"
+    market_share_weight: 22
+    allowed_cities:
+      - Casablanca
+      - Rabat
+      - Marrakech
+      - Agadir
+
+  - acronym: "CMR"
+    full_name: "CMH Carburants"
+    market_share_weight: 15
+    allowed_cities:
+      - Casablanca
+      - Rabat
+      - Fes
+      - Meknes
+      - Tangier
+ELECTRONICS:
+  - acronym: "ELP"
+    full_name: "Electroplanet"
+    market_share_weight: 100
+    allowed_cities:
+      - Casablanca
+      - Rabat
+      - Tangier
+      - Marrakech
+      - Agadir
+      - Fes
+      - Meknes
+      - Oujda
+      - Kenitra
+      - Tetouan
+      - El Jadida
+      - Nador
+
+  - acronym: "COS"
+    full_name: "Cosmos Electro"
+    market_share_weight: 82
+    allowed_cities:
+      - Casablanca
+      - Rabat
+      - Tangier
+      - Marrakech
+      - Agadir
+      - Fes
+      - Meknes
+
+  - acronym: "BRC"
+    full_name: "Brands & Corners"
+    market_share_weight: 68
+    allowed_cities:
+      - Casablanca
+      - Rabat
+      - Marrakech
+      - Tangier
+
+  - acronym: "MIC"
+    full_name: "Microchoix"
+    market_share_weight: 60
+    allowed_cities:
+      - Casablanca
+      - Rabat
+      - Fes
+
+  - acronym: "ULP"
+    full_name: "Ultra PC"
+    market_share_weight: 58
+    allowed_cities:
+      - Casablanca
+      - Rabat
+
+  - acronym: "DIS"
+    full_name: "Disway Store"
+    market_share_weight: 52
+    allowed_cities:
+      - Casablanca
+      - Rabat
+
+  - acronym: "SMS"
+    full_name: "Samsung Store Maroc"
+    market_share_weight: 72
+    allowed_cities:
+      - Casablanca
+      - Rabat
+      - Marrakech
+      - Tangier
+      - Agadir
+      - Fes
+
+  - acronym: "APL"
+    full_name: "Apple Premium Reseller (iStyle)"
+    market_share_weight: 55
+    allowed_cities:
+      - Casablanca
+      - Rabat
+      - Marrakech
+
+  - acronym: "XMI"
+    full_name: "Xiaomi Store Maroc"
+    market_share_weight: 62
+    allowed_cities:
+      - Casablanca
+      - Rabat
+      - Tangier
+      - Marrakech
+      - Agadir
+      - Fes
+
+  - acronym: "HUA"
+    full_name: "Huawei Experience Store"
+    market_share_weight: 48
+    allowed_cities:
+      - Casablanca
+      - Rabat
+      - Tangier
+      - Marrakech
+      - Agadir
+      - Fes
+
+  - acronym: "OPP"
+    full_name: "OPPO Store Maroc"
+    market_share_weight: 42
+    allowed_cities:
+      - Casablanca
+      - Rabat
+      - Marrakech
+      - Tangier
+
+  - acronym: "HON"
+    full_name: "Honor Store Maroc"
+    market_share_weight: 35
+    allowed_cities:
+      - Casablanca
+      - Rabat
+      - Marrakech
+
+  - acronym: "LGM"
+    full_name: "LG Brand Shop"
+    market_share_weight: 30
+    allowed_cities:
+      - Casablanca
+      - Rabat
+
+  - acronym: "SNY"
+    full_name: "Sony Center Maroc"
+    market_share_weight: 28
+    allowed_cities:
+      - Casablanca
+      - Rabat
+
+  - acronym: "JMB"
+    full_name: "Jumia Maroc"
+    market_share_weight: 95
+    allowed_cities:
+      - Casablanca
+      - Rabat
+      - Tangier
+      - Marrakech
+      - Agadir
+      - Fes
+      - Meknes
+      - Kenitra
+      - Oujda
+      - Tetouan
+      - Nador
+      - El Jadida
+      - Safi
+      - Beni Mellal
+      - Ouarzazate
+      - Errachidia
+      - Laayoune
+      - Dakhla
+HOME_FURNITURE:
+  - acronym: "IKI"
+    full_name: "IKEA Maroc"
+    market_share_weight: 100
+    allowed_cities:
+      - Casablanca
+
+  - acronym: "KIT"
+    full_name: "KITEA"
+    market_share_weight: 95
+    allowed_cities:
+      - Casablanca
+      - Rabat
+      - Tangier
+      - Marrakech
+      - Agadir
+      - Fes
+      - Meknes
+      - Oujda
+      - Kenitra
+
+  - acronym: "KCM"
+    full_name: "KITEA Géant"
+    market_share_weight: 82
+    allowed_cities:
+      - Casablanca
+      - Rabat
+      - Marrakech
+      - Tangier
+
+  - acronym: "MOB"
+    full_name: "Mobilia"
+    market_share_weight: 74
+    allowed_cities:
+      - Casablanca
+      - Rabat
+      - Marrakech
+      - Tangier
+      - Agadir
+
+  - acronym: "KAW"
+    full_name: "Kaoba"
+    market_share_weight: 60
+    allowed_cities:
+      - Casablanca
+      - Rabat
+      - Marrakech
+      - Tangier
+
+  - acronym: "MRB"
+    full_name: "Miro Home"
+    market_share_weight: 48
+    allowed_cities:
+      - Casablanca
+      - Rabat
+
+  - acronym: "BRI"
+    full_name: "Bricoma"
+    market_share_weight: 92
+    allowed_cities:
+      - Casablanca
+      - Rabat
+      - Tangier
+      - Marrakech
+      - Agadir
+      - Fes
+      - Meknes
+      - Oujda
+      - Kenitra
+      - Tetouan
+
+  - acronym: "MRJ"
+    full_name: "Mr Bricolage Maroc"
+    market_share_weight: 42
+    allowed_cities:
+      - Casablanca
+      - Rabat
+
+  - acronym: "DEC"
+    full_name: "Deco Center"
+    market_share_weight: 35
+    allowed_cities:
+      - Casablanca
+      - Rabat
+      - Marrakech
+
+  - acronym: "HOM"
+    full_name: "Home Store"
+    market_share_weight: 30
+    allowed_cities:
+      - Casablanca
+      - Rabat
+SPORTS:
+  - acronym: "DEC"
+    full_name: "Decathlon Maroc"
+    market_share_weight: 100
+    allowed_cities:
+      - Casablanca
+      - Rabat
+      - Tangier
+      - Marrakech
+      - Agadir
+      - Fes
+
+  - acronym: "GSP"
+    full_name: "Go Sport Maroc"
+    market_share_weight: 70
+    allowed_cities:
+      - Casablanca
+      - Rabat
+
+  - acronym: "FTB"
+    full_name: "Footballdz Store Maroc"
+    market_share_weight: 35
+    allowed_cities:
+      - Casablanca
+      - Rabat
+
+  - acronym: "ADS"
+    full_name: "Adidas Store"
+    market_share_weight: 75
+    allowed_cities:
+      - Casablanca
+      - Rabat
+      - Tangier
+      - Marrakech
+
+  - acronym: "NIK"
+    full_name: "Nike Store"
+    market_share_weight: 72
+    allowed_cities:
+      - Casablanca
+      - Rabat
+      - Marrakech
+
+  - acronym: "PUM"
+    full_name: "Puma Store"
+    market_share_weight: 50
+    allowed_cities:
+      - Casablanca
+      - Rabat
+      - Marrakech
+
+  - acronym: "UND"
+    full_name: "Under Armour"
+    market_share_weight: 28
+    allowed_cities:
+      - Casablanca
+
+TOYS:
+  - acronym: "JOU"
+    full_name: "JouéClub Maroc"
+    market_share_weight: 100
+    allowed_cities:
+      - Casablanca
+      - Rabat
+      - Marrakech
+
+  - acronym: "KJG"
+    full_name: "King Jouet Maroc"
+    market_share_weight: 82
+    allowed_cities:
+      - Casablanca
+      - Rabat
+
+  - acronym: "SMY"
+    full_name: "Smyths Toys"
+    market_share_weight: 18
+    allowed_cities:
+      - Casablanca
+
+  - acronym: "LGR"
+    full_name: "LEGO Certified Store"
+    market_share_weight: 45
+    allowed_cities:
+      - Casablanca
+      - Rabat
+
+  - acronym: "ORK"
+    full_name: "Orchestra Maroc"
+    market_share_weight: 72
+    allowed_cities:
+      - Casablanca
+      - Rabat
+      - Tangier
+      - Marrakech
+      - Agadir
+      - Fes
+
+TELECOM:
+  - acronym: "IAM"
+    full_name: "Maroc Telecom"
+    market_share_weight: 100
+    allowed_cities: "NATIONWIDE"
+
+  - acronym: "ORG"
+    full_name: "Orange Maroc"
+    market_share_weight: 90
+    allowed_cities: "NATIONWIDE"
+
+  - acronym: "WIN"
+    full_name: "inwi"
+    market_share_weight: 82
+    allowed_cities: "NATIONWIDE"
+
+  - acronym: "IAM"
+    full_name: "Maroc Telecom Boutique"
+    market_share_weight: 65
+    allowed_cities:
+      - Casablanca
+      - Rabat
+      - Tangier
+      - Marrakech
+      - Agadir
+      - Fes
+      - Meknes
+      - Oujda
+      - Kenitra
+      - Tetouan
+
+  - acronym: "ORB"
+    full_name: "Orange Boutique"
+    market_share_weight: 60
+    allowed_cities:
+      - Casablanca
+      - Rabat
+      - Tangier
+      - Marrakech
+      - Agadir
+      - Fes
+      - Meknes
+      - Oujda
+
+  - acronym: "IWB"
+    full_name: "inwi Boutique"
+    market_share_weight: 55
+    allowed_cities:
+      - Casablanca
+      - Rabat
+      - Tangier
+      - Marrakech
+      - Agadir
+      - Fes
+      - Meknes
+      - Oujda
+AUTOMOTIVE:
+  - acronym: "NRA"
+    full_name: "Norauto Maroc"
+    market_share_weight: 100
+    allowed_cities:
+      - Casablanca
+      - Rabat
+      - Tangier
+      - Marrakech
+      - Agadir
+
+  - acronym: "FEU"
+    full_name: "Feu Vert Maroc"
+    market_share_weight: 85
+    allowed_cities:
+      - Casablanca
+      - Rabat
+      - Tangier
+      - Marrakech
+
+  - acronym: "AUT"
+    full_name: "Auto Hall"
+    market_share_weight: 80
+    allowed_cities:
+      - Casablanca
+      - Rabat
+      - Tangier
+      - Marrakech
+      - Agadir
+      - Fes
+      - Meknes
+      - Oujda
+      - Kenitra
+      - Tetouan
+
+  - acronym: "SCA"
+    full_name: "Scama"
+    market_share_weight: 60
+    allowed_cities:
+      - Casablanca
+      - Rabat
+      - Tangier
+      - Marrakech
+      - Agadir
+      - Fes
+
+  - acronym: "SOM"
+    full_name: "SOMACA Services"
+    market_share_weight: 30
+    allowed_cities:
+      - Casablanca
+
+  - acronym: "RNL"
+    full_name: "Renault Maroc"
+    market_share_weight: 72
+    allowed_cities:
+      - Casablanca
+      - Rabat
+      - Tangier
+      - Marrakech
+      - Agadir
+      - Fes
+      - Meknes
+      - Oujda
+
+  - acronym: "DAC"
+    full_name: "Dacia Maroc"
+    market_share_weight: 68
+    allowed_cities:
+      - Casablanca
+      - Rabat
+      - Tangier
+      - Marrakech
+      - Agadir
+      - Fes
+      - Meknes
+
+  - acronym: "TTA"
+    full_name: "Toyota du Maroc"
+    market_share_weight: 62
+    allowed_cities:
+      - Casablanca
+      - Rabat
+      - Tangier
+      - Marrakech
+      - Agadir
+      - Fes
+
+  - acronym: "HYU"
+    full_name: "Hyundai Maroc"
+    market_share_weight: 55
+    allowed_cities:
+      - Casablanca
+      - Rabat
+      - Tangier
+      - Marrakech
+      - Agadir
+      - Fes
+
+DIY:
+  - acronym: "BRI"
+    full_name: "Bricoma"
+    market_share_weight: 100
+    allowed_cities:
+      - Casablanca
+      - Rabat
+      - Tangier
+      - Marrakech
+      - Agadir
+      - Fes
+      - Meknes
+      - Oujda
+      - Kenitra
+      - Tetouan
+
+  - acronym: "MRB"
+    full_name: "Mr Bricolage Maroc"
+    market_share_weight: 45
+    allowed_cities:
+      - Casablanca
+
+  - acronym: "RIC"
+    full_name: "Ricamière"
+    market_share_weight: 20
+    allowed_cities:
+      - Casablanca
+      - Rabat
+
+  - acronym: "QUC"
+    full_name: "Quincaillerie Centrale"
+    market_share_weight: 18
+    allowed_cities:
+      - Casablanca
+      - Rabat
+      - Fes
+
+JEWELRY:
+  - acronym: "AZR"
+    full_name: "Azuelos"
+    market_share_weight: 100
+    allowed_cities:
+      - Casablanca
+      - Rabat
+      - Tangier
+      - Marrakech
+      - Agadir
+      - Fes
+
+  - acronym: "MUR"
+    full_name: "Murano"
+    market_share_weight: 72
+    allowed_cities:
+      - Casablanca
+      - Rabat
+      - Marrakech
+
+  - acronym: "SWA"
+    full_name: "Swarovski"
+    market_share_weight: 68
+    allowed_cities:
+      - Casablanca
+      - Rabat
+      - Marrakech
+      - Tangier
+
+  - acronym: "PDM"
+    full_name: "Pandora Maroc"
+    market_share_weight: 55
+    allowed_cities:
+      - Casablanca
+      - Rabat
+      - Marrakech
+
+  - acronym: "MAT"
+    full_name: "Matière Précieuse"
+    market_share_weight: 35
+    allowed_cities:
+      - Casablanca
+      - Rabat
+
+  - acronym: "DAM"
+    full_name: "Damas Jewellery"
+    market_share_weight: 25
+    allowed_cities:
+      - Casablanca
+HOTELS:
+  - acronym: "ACC"
+    full_name: "Accor Hotels Maroc"
+    market_share_weight: 100
+    allowed_cities:
+      - Casablanca
+      - Rabat
+      - Tangier
+      - Marrakech
+      - Agadir
+      - Fes
+      - Meknes
+      - Oujda
+      - El Jadida
+      - Essaouira
+      - Saidia
+      - Tetouan
+
+  - acronym: "IBS"
+    full_name: "ibis"
+    market_share_weight: 90
+    allowed_cities:
+      - Casablanca
+      - Rabat
+      - Tangier
+      - Marrakech
+      - Agadir
+      - Fes
+      - El Jadida
+
+  - acronym: "NVS"
+    full_name: "Novotel"
+    market_share_weight: 82
+    allowed_cities:
+      - Casablanca
+      - Mohammedia
+      - Tangier
+
+  - acronym: "SFM"
+    full_name: "Sofitel"
+    market_share_weight: 72
+    allowed_cities:
+      - Casablanca
+      - Rabat
+      - Marrakech
+      - Agadir
+      - Essaouira
+
+  - acronym: "HYT"
+    full_name: "Hyatt Regency"
+    market_share_weight: 68
+    allowed_cities:
+      - Casablanca
+      - Taghazout
+
+  - acronym: "RDC"
+    full_name: "Radisson Blu"
+    market_share_weight: 65
+    allowed_cities:
+      - Casablanca
+      - Marrakech
+      - Taghazout
+      - Saidia
+
+  - acronym: "MVT"
+    full_name: "Mövenpick"
+    market_share_weight: 55
+    allowed_cities:
+      - Marrakech
+      - Mansour Eddahbi
+
+  - acronym: "KNZ"
+    full_name: "Kenzi Hotels"
+    market_share_weight: 78
+    allowed_cities:
+      - Casablanca
+      - Rabat
+      - Marrakech
+      - Agadir
+      - Ouarzazate
+
+  - acronym: "ATL"
+    full_name: "Atlas Hospitality"
+    market_share_weight: 70
+    allowed_cities:
+      - Casablanca
+      - Marrakech
+      - Agadir
+      - Ouarzazate
+      - Beni Mellal
+
+  - acronym: "BRC"
+    full_name: "Barceló Hotels"
+    market_share_weight: 52
+    allowed_cities:
+      - Casablanca
+      - Tangier
+      - Agadir
+
+  - acronym: "RIU"
+    full_name: "RIU Hotels & Resorts"
+    market_share_weight: 58
+    allowed_cities:
+      - Agadir
+      - Taghazout
+
+  - acronym: "FRM"
+    full_name: "Four Seasons Hotel Casablanca"
+    market_share_weight: 40
+    allowed_cities:
+      - Casablanca
+
+  - acronym: "MAM"
+    full_name: "Mandarin Oriental Marrakech"
+    market_share_weight: 30
+    allowed_cities:
+      - Marrakech
+
+  - acronym: "MAM"
+    full_name: "Marriott Hotels"
+    market_share_weight: 60
+    allowed_cities:
+      - Casablanca
+      - Rabat
+      - Fes
+
+  - acronym: "ONM"
+    full_name: "ONOMO Hotels"
+    market_share_weight: 75
+    allowed_cities:
+      - Casablanca
+      - Rabat
+      - Tangier
+      - Marrakech
+      - Agadir
+      - Fes
+      - Tetouan
+      - Dakhla
