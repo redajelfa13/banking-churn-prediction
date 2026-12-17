@@ -1,3 +1,7 @@
+> **Which run this covers:** an earlier training run, verified on 2026-08-08 (Random Forest, threshold 0.5,
+> ROC-AUC 0.86, PR-AUC 0.47). It is not the final model. For the final tuned LightGBM and its results, see the
+> [README](../../README.md#results).
+
 # Churn Model Training — Verification Report
 
 ## 1. Executive Summary
